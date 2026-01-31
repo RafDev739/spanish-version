@@ -1,0 +1,56 @@
+{
+  "testimonials": {
+    "metadata": {
+      "title": "Reseñas de Clientes | Testimonios | Pictures With Magic",
+      "description": "Lea reseñas de nuestros clientes satisfechos sobre nuestros servicios de preservación, escaneo, organización y restauración de fotos. Historias reales de clientes reales."
+    },
+    "hero": {
+      "title": "Lo Que Dicen Nuestros Clientes",
+      "subtitle": "Historias reales de familias a las que hemos ayudado a preservar sus preciosos recuerdos"
+    },
+    "preview": {
+      "title": "Lo Que Dicen Nuestros Clientes",
+      "subtitle": "Historias reales de familias a las que hemos ayudado a preservar sus preciosos recuerdos",
+      "readAllReviews": "Ver Todas las Reseñas"
+    },
+    "stats": {
+      "totalReviews": "Total de Reseñas",
+      "averageRating": "Calificación Promedio",
+      "services": {
+        "scanning": "Escaneo",
+        "organization": "Organización",
+        "restoration": "Restauración",
+        "albums": "Álbumes"
+      }
+    },
+    "featured": {
+      "title": "Reseñas Destacadas",
+      "subtitle": "Testimonios detallados de nuestros clientes más satisfechos"
+    },
+    "more": {
+      "title": "Más Reseñas de Clientes"
+    },
+    "cta": {
+      "title": "¿Listo para Crear Su Propia Historia de Éxito?",
+      "subtitle": "Únase a más de 100 familias satisfechas que han preservado sus preciosos recuerdos con nosotros"
+    },
+    "items": {
+      "evelynS": {
+        "name": "Evelyn S.",
+        "text": "Durante los últimos años he tenido la alegría de trabajar con Mili Parra Castro en dos importantes Libros de Legado que honran las vidas de mis padres y los padres de mi esposo. Mili proporcionó el liderazgo creativo continuo, el escaneo y la impresión de dos hermosos álbumes que bendijeron a mi familia inmensamente. Durante los períodos de creación de estos libros, a menudo estaba en otro estado y ella y yo trabajamos juntas a través de Dropbox, lo que me permitió responder a las ubicaciones iniciales y participar con mis preferencias personales de fotos. ¡Fue muy divertido trabajar con Mili, quien siempre estuvo dispuesta y capaz, y siempre generosa con sus mejores consejos y muchos talentos! Los libros siguieron a mis padres a través de sus años de infancia hasta sus vidas con mi infancia temprana y años de casada con sus nietos. Estos Libros de Legado resultaron ser fabulosos recuerdos para mis nietos que permitieron a todos reflexionar sobre su herencia como no podrían haberlo hecho de otra manera. Nuestra familia inmediata y extendida disfrutó tener copias con maravillosos recuerdos y nuevas perspectivas sobre sus propias vidas. También nos permitió deshacernos de toneladas de álbumes de recortes que nuestros dos hijos no habrían sabido qué hacer con ellos una vez que se los dieran. ¡Estoy tan agradecida de haber encontrado a Mili para ayudarme con mis proyectos de fotos y realmente no puedo esperar para comenzar a condensar los otros 20 álbumes de fotos en mi armario, los que mis hijos tendrían problemas para digerir! ¡Ella lo hace fácil, divertido y siempre hermoso! Su equipo permite la restauración de fotos antiguas y realmente nada es imposible bajo su dirección. Mili siempre busca complacer y es una verdadera bendición trabajar con ella."
+      },
+      "suzanneB": {
+        "name": "Suzanne B.",
+        "text": "¡Trabajar con Mili ha sido un salvavidas! Ella agregó un nivel de profesionalismo y espíritu de 'sí se puede' a lo que yo veía como una tarea abrumadora... escanear, etiquetar y organizar más de 100 años de fotos, cartas y recuerdos. Estoy tan aliviada de que ahora puedo pasar estos tesoros familiares a las futuras generaciones de una manera fácil de acceder. No podría haberlo hecho sin Mili."
+      },
+      "mariaIsabel": {
+        "name": "Maria Isabel Colmenares",
+        "text": "Cuando dejé mi país y tuve que empacar dos maletas con mis pertenencias, mi pensamiento fue, ¿y mis álbumes de fotos? Eran parte de mi historia, la historia de mi familia... Desarmé mis álbumes de fotos y puse todos mis recuerdos en un maletín. Comencé a trabajar y construir mi nueva vida y mis fotos todavía estaban en el maletín, hasta que descubrí que había alguien cuyo trabajo era organizar y preservar todas esas fotos. La verdad es que hacen honor a su nombre: \"Magia\". Estoy feliz porque ahora no tengo mis fotos y recuerdos en un maletín. Los tengo escaneados y guardados y en unos pocos álbumes que puedo disfrutar y compartir cuando quiera. Estoy encantada con el trabajo que hicieron y los recomiendo ampliamente."
+      },
+      "amyFlynn": {
+        "name": "Amy Flynn",
+        "text": "Mili de Pictures With Magic es un sueño para trabajar. Las comunicaciones por correo electrónico o teléfono fueron fáciles y siempre respondió rápidamente. Tenía un gran desorden en mi computadora, con múltiples bibliotecas de fotos y diferentes aplicaciones y sin idea de cómo poner todo en orden. Tenía que deshacerme de miles de duplicados y establecer un sistema para organizar mis fotos y mantenerlas así en el futuro. Era un trabajo abrumador para mí. Mili vino a mi casa, revisó el problema y me envió por correo electrónico una propuesta para arreglar todo y dejarme con un sistema funcional. Fue costoso, pero era un trabajo grande que tomó numerosas visitas y muchas horas de trabajo de su parte. Ella habría estado feliz de mostrarme qué hacer y dejarme hacerlo yo misma si lo prefería, y podría haber ahorrado dinero de esa manera, pero quería que ella lo hiciera para poder empezar de nuevo. Ella recomendó programas, pero estaba abierta a usar los que yo prefiriera. Me dio actualizaciones escritas en cada visita sobre exactamente lo que había hecho y lo que quedaba por hacer. Al final, fue fácil y agradable trabajar con ella, y mis fotos están todas organizadas en un sistema fácil de usar con múltiples copias de seguridad. La recomendaría mucho si necesita ayuda para crear y mantener un sistema práctico y útil para sus fotos invaluables."
+      }
+    }
+  }
+}

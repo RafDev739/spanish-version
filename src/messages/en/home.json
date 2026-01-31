@@ -1,0 +1,109 @@
+{
+  "home": {
+    "metadata": {
+      "title": "Pictures With Magic | Photo Organization | Photo Restoration | Boca Raton, FL",
+      "description": "Professional photo scanning, organization, and restoration services in Boca Raton, FL. Serving Palm Beach, Broward, Pinellas, and Hillsborough counties. Preserve your precious memories with our certified Photo Manager."
+    },
+    "hero": {
+      "title": "Preserve Your Family Memories for Generations",
+      "subtitle": "Professional photo scanning, organization, and restoration services",
+      "seeOurWork": "See Our Work",
+      "valueProps": {
+        "highQualityScanning": "High-quality 600 DPI scanning",
+        "certifiedPhotoManager": "Certified Photo Manager",
+        "localPickupDelivery": "Local pickup & delivery"
+      },
+      "trustBadge": {
+        "familiesServed": "families served",
+        "photosPreserved": "photos preserved"
+      }
+    },
+    "mission": {
+      "statement": "My passion is telling stories through photographs and narrative, preserving history in photo albums you can hold"
+    },
+    "rememberWhen": {
+      "title": "We can help manage your photo collection",
+      "subtitle": "Photo Organization & Photo Management services"
+    },
+    "services": {
+      "title": "Our Services",
+      "subtitle": "Transform your precious memories into organized, preserved treasures",
+      "photoScanning": {
+        "title": "Photo Scanning",
+        "description": "Convert your printed photos to high-quality digital images",
+        "alt": "Photo scanning service - Kodak scanner with photos"
+      },
+      "photoOrganization": {
+        "title": "Photo Organization",
+        "description": "Organize and categorize your memories for easy access",
+        "alt": "Photo organization service - organized photo boxes and binders"
+      },
+      "bringMemoriesToLife": {
+        "title": "Bring Your Memories to Life",
+        "description": "Photo books and video slideshows to share your story",
+        "alt": "Photo books and slideshows service"
+      },
+      "allAboutPhotos": {
+        "title": "All About Photos",
+        "description": "Photo restoration, montage, and digital enhancement",
+        "alt": "All About Photos service - photo montage and enhancement"
+      }
+    },
+    "howItWorks": {
+      "title": "How It Works",
+      "subtitle": "Our simple 3-step process to get started",
+      "step1": {
+        "title": "Complimentary Phone Call",
+        "description": "Contact us to discuss your project. We'll answer your questions and learn about your photo preservation needs."
+      },
+      "step2": {
+        "title": "Discovery Session",
+        "description": "I have a discovery session with you to make an inventory of the material and have a better idea of the size of the collection and types of media in it."
+      },
+      "step3": {
+        "title": "Plan & Approval",
+        "description": "After the discovery session, I prepare a detailed plan and send it to you for approval before we begin preserving your memories."
+      },
+      "processLink": "Want to understand our process better? See the detailed steps for each service type.",
+      "learnMoreProcess": "Learn more about our process"
+    },
+    "faq": {
+      "title": "Questions? We've Got Answers",
+      "subtitle": "Everything you need to know about preserving your precious memories"
+    },
+    "typicalProjects": {
+      "title": "See Yourself in These Stories?",
+      "subtitle": "Real scenarios from families we have helped preserve their precious memories",
+      "cta": "Does one of these scenarios sound familiar? Let us help you find the perfect solution.",
+      "scenarioLabel": "The Scenario:",
+      "solutionLabel": "Our Solution:",
+      "projects": {
+        "preservingHistory": {
+          "title": "Preserving Family History",
+          "scenario": "You have 50+ years of family photos scattered across albums, shoeboxes, and drawers. You want to create a digital archive your children and grandchildren can easily access.",
+          "solution": "We scan and organize your entire collection chronologically, creating a searchable digital archive with proper labeling and dating. Delivered on USB drive with cloud backup options."
+        },
+        "memorialAlbum": {
+          "title": "Creating a Memorial Album",
+          "scenario": "You want to honor a loved one by creating a beautiful legacy book combining restored vintage photos with modern family pictures and meaningful stories.",
+          "solution": "We scan and restore old photos, organize them with recent images, and design a professional photo book that celebrates their life story for generations to treasure."
+        },
+        "decluttering": {
+          "title": "Decluttering Your Photo Collection",
+          "scenario": "You have 10,000+ digital photos across multiple devices and cloud services. It is overwhelming and you cannot find anything when you need it.",
+          "solution": "We consolidate all photos from various sources, remove duplicates, organize by date and event, and set up a sustainable system so you can easily find and share memories."
+        },
+        "restoring": {
+          "title": "Restoring Damaged Photos",
+          "scenario": "Your treasured family portraits have water damage, tears, or severe fading. You thought they were lost forever but want to try to save them.",
+          "solution": "Our expert restoration services can repair damage, remove stains, restore fading, and digitally reconstruct missing sections to bring your photos back to life."
+        },
+        "learning": {
+          "title": "Learning to Organize",
+          "scenario": "You want to tackle your photo chaos yourself but do not know where to start. You need guidance, strategies, and hands-on practice.",
+          "solution": "Join our Sip & Sort Workshops where you learn professional organization techniques in a fun, supportive environment. Leave with a personalized action plan."
+        }
+      }
+    }
+  }
+}

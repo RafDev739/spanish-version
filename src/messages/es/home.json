@@ -1,0 +1,109 @@
+{
+  "home": {
+    "metadata": {
+      "title": "Pictures With Magic | Organización de Fotos | Restauración de Fotos | Boca Raton, FL",
+      "description": "Servicios profesionales de escaneo, organización y restauración de fotos en Boca Raton, FL. Servimos los condados de Palm Beach, Broward, Pinellas e Hillsborough. Preserve sus preciosos recuerdos con nuestra Photo Manager certificada."
+    },
+    "hero": {
+      "title": "Preserve los Recuerdos Familiares para las Generaciones",
+      "subtitle": "Servicios profesionales de escaneo, organización y restauración de fotos",
+      "seeOurWork": "Ver Nuestro Trabajo",
+      "valueProps": {
+        "highQualityScanning": "Escaneo de alta calidad a 600 DPI",
+        "certifiedPhotoManager": "Photo Manager Certificada",
+        "localPickupDelivery": "Recogida y entrega local"
+      },
+      "trustBadge": {
+        "familiesServed": "familias atendidas",
+        "photosPreserved": "fotos preservadas"
+      }
+    },
+    "mission": {
+      "statement": "Mi pasión es contar historias a través de fotografías y narrativas, preservando la historia en álbumes de fotos que puedas sostener"
+    },
+    "rememberWhen": {
+      "title": "Podemos ayudarle a administrar su colección de fotos",
+      "subtitle": "Servicios de organización y gestión de fotos"
+    },
+    "services": {
+      "title": "Nuestros Servicios",
+      "subtitle": "Transforme sus preciosos recuerdos en tesoros organizados y preservados",
+      "photoScanning": {
+        "title": "Escaneo de Fotos",
+        "description": "Convierta sus fotos impresas en imágenes digitales de alta calidad",
+        "alt": "Servicio de escaneo de fotos - escáner Kodak con fotos"
+      },
+      "photoOrganization": {
+        "title": "Organización de Fotos",
+        "description": "Organice y categorice sus recuerdos para fácil acceso",
+        "alt": "Servicio de organización de fotos - cajas y carpetas organizadas"
+      },
+      "bringMemoriesToLife": {
+        "title": "Da Vida a Tus Recuerdos",
+        "description": "Libros de fotos y videos para compartir su historia",
+        "alt": "Servicio de libros de fotos y presentaciones"
+      },
+      "allAboutPhotos": {
+        "title": "Todo Sobre Fotos",
+        "description": "Restauración de fotos, montajes y mejoras digitales",
+        "alt": "Servicio Todo Sobre Fotos - montaje y mejora de fotos"
+      }
+    },
+    "howItWorks": {
+      "title": "Cómo Funciona",
+      "subtitle": "Nuestro sencillo proceso de 3 pasos para comenzar",
+      "step1": {
+        "title": "Llamada Telefónica Gratuita",
+        "description": "Contáctenos para hablar de su proyecto. Responderemos sus preguntas y aprenderemos sobre sus necesidades de preservación de fotos."
+      },
+      "step2": {
+        "title": "Sesión de Descubrimiento",
+        "description": "Tengo una sesión de descubrimiento con usted para hacer un inventario del material y tener una mejor idea del tamaño de la colección y los tipos de medios que contiene."
+      },
+      "step3": {
+        "title": "Plan y Aprobación",
+        "description": "Después de la sesión de descubrimiento, preparo un plan detallado y se lo envío para su aprobación antes de comenzar a preservar sus recuerdos."
+      },
+      "processLink": "¿Quiere entender mejor nuestro proceso? Vea los pasos detallados para cada tipo de servicio.",
+      "learnMoreProcess": "Conozca más sobre nuestro proceso"
+    },
+    "faq": {
+      "title": "¿Preguntas? Tenemos Respuestas",
+      "subtitle": "Todo lo que necesita saber sobre la preservación de sus preciosos recuerdos"
+    },
+    "typicalProjects": {
+      "title": "¿Se Identifica con Estas Historias?",
+      "subtitle": "Escenarios reales de familias a las que hemos ayudado a preservar sus preciosos recuerdos",
+      "cta": "¿Alguno de estos escenarios le resulta familiar? Permítanos ayudarle a encontrar la solución perfecta.",
+      "scenarioLabel": "El Escenario:",
+      "solutionLabel": "Nuestra Solución:",
+      "projects": {
+        "preservingHistory": {
+          "title": "Preservando la Historia Familiar",
+          "scenario": "Tiene más de 50 años de fotos familiares dispersas en álbumes, cajas de zapatos y cajones. Quiere crear un archivo digital al que sus hijos y nietos puedan acceder fácilmente.",
+          "solution": "Escaneamos y organizamos toda su colección cronológicamente, creando un archivo digital con búsqueda, etiquetado y fechado apropiado. Entregado en USB con opciones de respaldo en la nube."
+        },
+        "memorialAlbum": {
+          "title": "Creando un Álbum Conmemorativo",
+          "scenario": "Quiere honrar a un ser querido creando un hermoso libro de legado que combine fotos vintage restauradas con fotos familiares modernas e historias significativas.",
+          "solution": "Escaneamos y restauramos fotos antiguas, las organizamos con imágenes recientes y diseñamos un libro de fotos profesional que celebra su historia de vida para que las generaciones lo atesoren."
+        },
+        "decluttering": {
+          "title": "Organizando su Colección de Fotos",
+          "scenario": "Tiene más de 10,000 fotos digitales en múltiples dispositivos y servicios en la nube. Es abrumador y no puede encontrar nada cuando lo necesita.",
+          "solution": "Consolidamos todas las fotos de varias fuentes, eliminamos duplicados, organizamos por fecha y evento, y configuramos un sistema sostenible para que pueda encontrar y compartir recuerdos fácilmente."
+        },
+        "restoring": {
+          "title": "Restaurando Fotos Dañadas",
+          "scenario": "Sus preciados retratos familiares tienen daños por agua, rasgaduras o decoloración severa. Pensó que estaban perdidos para siempre pero quiere intentar salvarlos.",
+          "solution": "Nuestros servicios expertos de restauración pueden reparar daños, eliminar manchas, restaurar el desvanecimiento y reconstruir digitalmente secciones faltantes para devolver la vida a sus fotos."
+        },
+        "learning": {
+          "title": "Aprendiendo a Organizar",
+          "scenario": "Quiere enfrentar el caos de sus fotos por su cuenta pero no sabe por dónde empezar. Necesita orientación, estrategias y práctica.",
+          "solution": "Únase a nuestros talleres Sip & Sort donde aprenderá técnicas profesionales de organización en un ambiente divertido y de apoyo. Se irá con un plan de acción personalizado."
+        }
+      }
+    }
+  }
+}

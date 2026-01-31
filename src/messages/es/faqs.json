@@ -1,0 +1,49 @@
+{
+  "faqs": {
+    "title": "Preguntas Frecuentes",
+    "subtitle": "Encuentre respuestas a preguntas comunes sobre nuestros servicios",
+    "stillHaveQuestions": "¿Todavía tiene preguntas? ¡Estamos aquí para ayudar!",
+    "contactUs": "Contáctenos",
+    "categories": {
+      "general": "General",
+      "scanning": "Escaneo",
+      "organization": "Organización",
+      "restoration": "Restauración",
+      "pricing": "Precios"
+    },
+    "trustFAQs": {
+      "handlePhotos": {
+        "question": "¿Cómo manejan mis preciosas fotos?",
+        "answer": "Tratamos sus fotos con el mayor cuidado y respeto. Todas las fotos se manejan en un ambiente seguro, se registran y se rastrean durante todo el proceso. Utilizamos equipos profesionales y seguimos protocolos estrictos para garantizar que sus recuerdos estén seguros. La recogida y entrega local están disponibles en los condados de Pinellas e Hillsborough para minimizar el manejo."
+      },
+      "thousandsOfPhotos": {
+        "question": "¿Qué pasa si tengo miles de fotos?",
+        "answer": "¡No hay problema! Nos especializamos en colecciones grandes y hemos organizado exitosamente proyectos que van desde cientos hasta decenas de miles de fotos. Durante su consulta gratuita, evaluaremos el alcance de su proyecto y crearemos un plan personalizado que se ajuste a su cronograma y presupuesto. Podemos trabajar en fases si eso es más cómodo para usted."
+      },
+      "sortFirst": {
+        "question": "¿Necesito ordenar mis fotos primero?",
+        "answer": "¡Para nada! Ofrecemos servicios de organización como parte de nuestro proceso. Sin embargo, si prefiere pre-ordenar su colección, eso también está bien. Trabajaremos con cualquier estado en que se encuentren sus fotos. Muchos clientes encuentran más fácil dejarnos manejar la clasificación y organización."
+      },
+      "howLong": {
+        "question": "¿Cuánto tiempo toma?",
+        "answer": "El tiempo depende del tamaño y complejidad de su proyecto. Los proyectos pequeños (menos de 500 fotos) típicamente toman 1-2 semanas. Las colecciones más grandes pueden tomar varias semanas a algunos meses. Durante su consulta, le proporcionaremos un cronograma realista basado en sus necesidades específicas y nuestra agenda actual."
+      },
+      "digitalFormat": {
+        "question": "¿En qué formato recibiré mis fotos digitales?",
+        "answer": "Las fotos escaneadas se entregan como archivos JPEG de alta calidad a 600 DPI, organizadas en carpetas en una unidad USB. También podemos proporcionar entrega digital a través de servicios en la nube si lo prefiere. Las fotos se organizan por fecha, evento o su sistema preferido, con nombres de archivo descriptivos para una búsqueda fácil."
+      },
+      "areasServed": {
+        "question": "¿Qué áreas atienden?",
+        "answer": "Servimos principalmente los condados de Palm Beach y Broward, con servicio adicional en los condados de Pinellas e Hillsborough. La recogida y entrega local están disponibles para garantizar que sus fotos se manejen de manera segura sin necesidad de envío por correo. Contáctenos para discutir su ubicación específica."
+      },
+      "freeConsultation": {
+        "question": "¿La consulta es realmente gratuita y sin compromiso?",
+        "answer": "¡Absolutamente! Nuestra consulta es 100% gratuita y sin compromisos. Queremos entender sus necesidades, responder sus preguntas y proporcionar orientación experta. Nunca está obligado a proceder con nuestros servicios. Creemos en ganarnos su confianza a través de la transparencia y la experiencia."
+      },
+      "restoreDamaged": {
+        "question": "¿Pueden restaurar fotos severamente dañadas?",
+        "answer": "¡Sí! Tenemos amplia experiencia restaurando fotos con daños por agua, rasgaduras, desvanecimiento, manchas y secciones faltantes. Durante su consulta, podemos evaluar la condición de sus fotos y explicar qué restauración es posible. Muchas fotos que parecen estar más allá de la reparación pueden ser bellamente restauradas."
+      }
+    }
+  }
+}

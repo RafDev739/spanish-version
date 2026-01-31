@@ -3,6 +3,8 @@ interface ProjectCardProps {
   scenario: string;
   solution: string;
   icon: string;
+  scenarioLabel?: string;
+  solutionLabel?: string;
   className?: string;
 }
 
@@ -39,6 +41,8 @@ export default function ProjectCard({
   scenario,
   solution,
   icon,
+  scenarioLabel = "The Scenario:",
+  solutionLabel = "Our Solution:",
   className = '',
 }: ProjectCardProps) {
   return (
@@ -55,7 +59,7 @@ export default function ProjectCard({
 
       {/* Scenario */}
       <div className="mb-4">
-        <p className="text-sm font-semibold text-primary mb-1">The Scenario:</p>
+        <p className="text-sm font-semibold text-primary mb-1">{scenarioLabel}</p>
         <p className="text-neutral-600 text-sm">
           {scenario}
         </p>
@@ -63,7 +67,7 @@ export default function ProjectCard({
 
       {/* Solution */}
       <div>
-        <p className="text-sm font-semibold text-accent mb-1">Our Solution:</p>
+        <p className="text-sm font-semibold text-accent mb-1">{solutionLabel}</p>
         <p className="text-neutral-600 text-sm">
           {solution}
         </p>
