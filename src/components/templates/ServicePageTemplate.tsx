@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { useTranslations } from 'next-intl';
 import ServiceAreaBadge from '@/components/ui/ServiceAreaBadge';
 import SummaryBlock from '@/components/ui/SummaryBlock';
 import FeatureList from '@/components/ui/FeatureList';
@@ -50,6 +51,8 @@ export default function ServicePageTemplate({
   detailedContent,
   faqs,
 }: ServicePageTemplateProps) {
+  const t = useTranslations('services.common');
+
   return (
     <div className="min-h-screen">
       {/* Hero Section */}
@@ -64,7 +67,7 @@ export default function ServicePageTemplate({
               <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 19l-7-7 7-7" />
               </svg>
-              Back to Services
+              {t('backToServices')}
             </Link>
           </div>
 
@@ -107,7 +110,7 @@ export default function ServicePageTemplate({
           <div className="container mx-auto px-4 sm:px-6 lg:px-8">
             <div className="max-w-5xl mx-auto">
               <h2 className="text-3xl font-bold text-primary mb-8 font-heading text-center">
-                What We Offer
+                {t('whatWeOffer')}
               </h2>
               <FeatureList features={features} />
             </div>
@@ -129,7 +132,7 @@ export default function ServicePageTemplate({
       {/* FAQ Section */}
       <section className="py-12 md:py-16 bg-white">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-          <ServiceFAQ faqs={faqs} />
+          <ServiceFAQ faqs={faqs} title={t('frequentlyAskedQuestions')} />
         </div>
       </section>
 
@@ -137,10 +140,10 @@ export default function ServicePageTemplate({
       <section className="py-12 md:py-16 bg-primary text-white">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-3xl md:text-4xl font-bold mb-4 font-heading">
-            Ready to Get Started?
+            {t('readyToGetStarted')}
           </h2>
           <p className="text-xl mb-8 opacity-90 max-w-2xl mx-auto">
-            Schedule your free consultation today and let's preserve your precious memories together
+            {t('scheduleConsultation')}
           </p>
           <CTAButton variant="primary" size="lg" />
         </div>

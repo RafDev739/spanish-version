@@ -1,0 +1,337 @@
+{
+  "services": {
+    "metadata": {
+      "title": "Servicios de Fotos | Escaneo, Organización y Restauración | Boca Raton, FL",
+      "description": "Servicios profesionales de preservación de fotos incluyendo escaneo, organización y restauración. Photo Manager certificada sirviendo el sur de Florida con recogida y entrega local."
+    },
+    "hero": {
+      "title": "Nuestros Servicios",
+      "subtitle": "Transforme sus preciosos recuerdos en tesoros organizados y preservados",
+      "description": "Desde escaneo y organización hasta restauración y creación de álbumes personalizados, ofrecemos servicios completos de preservación de fotos adaptados a sus necesidades."
+    },
+    "cards": {
+      "photoScanning": {
+        "title": "Escaneo de Fotos",
+        "description": "Convierta sus fotos impresas en imágenes digitales de alta calidad"
+      },
+      "photoOrganization": {
+        "title": "Organización de Fotos",
+        "description": "Organice y categorice sus recuerdos para fácil acceso"
+      },
+      "bringMemoriesToLife": {
+        "title": "Da Vida a Tus Recuerdos",
+        "description": "Libros de fotos y videos para compartir su historia"
+      },
+      "allAboutPhotos": {
+        "title": "Todo Sobre Fotos",
+        "description": "Restauración de fotos, montajes y mejoras digitales"
+      }
+    },
+    "viewAll": {
+      "title": "¿Busca nuestro catálogo completo de servicios?",
+      "link": "Ver Todos los Servicios"
+    },
+    "cta": {
+      "title": "¿Listo para Preservar Sus Recuerdos?",
+      "subtitle": "Comience hoy con una consulta gratuita"
+    },
+    "common": {
+      "backToServices": "Volver a Servicios",
+      "learnMore": "Más Información",
+      "whatWeOffer": "Lo Que Ofrecemos",
+      "readyToGetStarted": "¿Listo para Comenzar?",
+      "scheduleConsultation": "Programe su consulta gratuita hoy y preservemos juntos sus preciosos recuerdos",
+      "photoGallery": "Galería de Fotos",
+      "frequentlyAskedQuestions": "Preguntas Frecuentes"
+    },
+    "scanPhotos": {
+      "metadata": {
+        "title": "Servicios de Escaneo de Fotos | Conversión Digital 600 DPI | Boca Raton",
+        "description": "Servicios profesionales de escaneo de fotos a 600 DPI. Convierta fotos impresas, diapositivas y negativos en imágenes digitales de alta calidad. Recogida y entrega local en los condados de Pinellas y Hillsborough."
+      },
+      "serviceName": "Escaneo de Fotos",
+      "tagline": "Modernice sus recuerdos con conversión digital profesional",
+      "summaryTitle": "Preserve Sus Fotos Digitalmente",
+      "summaryDescription": "Transforme sus fotos impresas en imágenes digitales de alta calidad que puede compartir, organizar y preservar fácilmente para las futuras generaciones. Nuestro escaneo profesional a 600 DPI captura cada detalle.",
+      "benefits": {
+        "share": "Comparta fotos instantáneamente con familiares y amigos por correo o redes sociales",
+        "albums": "Cree álbumes digitales combinando recuerdos antiguos y nuevos",
+        "protect": "Proteja contra pérdidas por deterioro, daños o desastres",
+        "space": "Libere espacio de almacenamiento físico mientras preserva recuerdos",
+        "backups": "Copias de seguridad fáciles en múltiples ubicaciones para tranquilidad"
+      },
+      "features": {
+        "highQuality": {
+          "title": "Escaneo de Alta Calidad 600 DPI",
+          "description": "El escaneo profesional a 600 DPI garantiza imágenes digitales cristalinas que capturan cada detalle de sus preciosas fotos."
+        },
+        "localPickup": {
+          "title": "Recogida y Entrega Local",
+          "description": "No necesita enviar por correo sus fotos irremplazables. Ofrecemos recogida y entrega conveniente en los condados de Pinellas y Hillsborough."
+        },
+        "multiFormat": {
+          "title": "Soporte de Múltiples Formatos",
+          "description": "Escaneamos fotos sueltas (3x3 a 8x10), diapositivas, negativos, y ofrecemos servicios especiales para artículos frágiles o de gran tamaño."
+        },
+        "safeSecurity": {
+          "title": "Manejo Seguro y Protegido",
+          "description": "Sus fotos son registradas, rastreadas y manejadas con el máximo cuidado durante todo el proceso de escaneo."
+        }
+      },
+      "faqs": {
+        "sizes": {
+          "question": "¿Qué tamaños de fotos pueden escanear?",
+          "answer": "Escaneamos fotos sueltas de 3x3 a 8x10 pulgadas a 600 DPI. Para artículos de gran tamaño, frágiles o especiales, contáctenos para una cotización personalizada."
+        },
+        "time": {
+          "question": "¿Cuánto tiempo toma el proceso de escaneo?",
+          "answer": "El tiempo de entrega depende de la cantidad de fotos. Durante su consulta gratuita, proporcionaremos un cronograma estimado para su proyecto específico."
+        },
+        "organize": {
+          "question": "¿Necesito organizar mis fotos antes del escaneo?",
+          "answer": "¡No! Escaneamos las fotos en el orden recibido. Si necesita servicios de organización, lo ofrecemos como servicio adicional para clasificar, etiquetar y categorizar su colección."
+        },
+        "format": {
+          "question": "¿En qué formato recibiré mis fotos escaneadas?",
+          "answer": "Las fotos escaneadas se entregan como archivos JPEG de alta calidad, organizados en carpetas en una unidad USB o mediante entrega digital, según su preferencia."
+        },
+        "damaged": {
+          "question": "¿Pueden manejar fotos dañadas o frágiles?",
+          "answer": "¡Sí! Tenemos experiencia trabajando con fotos dañadas y frágiles. Ofrecemos manejo especial y podemos combinar escaneo con servicios de restauración si es necesario."
+        }
+      },
+      "visualTitle": "Equipo de Escaneo Profesional"
+    },
+    "organize": {
+      "metadata": {
+        "title": "Organice Sus Recuerdos | Servicios de Organización de Fotos | Florida",
+        "description": "Organización profesional de fotos para colecciones impresas y digitales. Photo Manager certificada ayudándole a encontrar, clasificar y preservar más de 100 años de recuerdos. Sirviendo el sur de Florida."
+      },
+      "title": "Organice Sus Recuerdos",
+      "intro": "Sus recuerdos... Pueden ser fotos impresas antiguas que le dieron sus padres o familiares, guardadas en el garaje o en el ático... Pueden ser películas antiguas legado de sus antepasados... Pueden ser fotos almacenadas en sus cámaras o teléfonos inteligentes... Pueden ser de la boda de sus padres... Pueden ser de la graduación de su hijo... Pueden ser fotos almacenadas en sus computadoras... Pueden ser de la fiesta de Navidad de su trabajo... Pueden ser de cuando era joven... Y más, y más, y más...",
+      "certifiedMember": "Como Miembro Certificado de The Photo Managers, utilizamos sus metodologías y técnicas para asegurar que sus fotos estén catalogadas ordenadamente, seguras y accesibles. Además, proporcionamos capacitación sobre cómo organizar fotos usando nuestras técnicas y metodologías.",
+      "iThinkICan": "Creo Que Puedo. Para aquellas personas que les gusta participar en todo el proceso de organización, trabajaremos con ellos usando el proceso de organización.",
+      "beAllYours": "Todo Tuyo. Para aquellas personas ocupadas que no tienen tiempo, organizaremos sus fotos con mínima participación de su parte.",
+      "digital": {
+        "title": "Servicios de Organización de Fotos Digitales",
+        "intro": "Su colección digital hoy en día probablemente incluye fotos dispersas entre diferentes dispositivos e incluso en la nube. Con los teléfonos inteligentes como nuestra cámara principal, las fotos están almacenadas en todas partes; en redes sociales, en secuencias de fotos, en memorias de evaluación y algunas otras solo se usan para ilustrar algo o compartir una idea o hecho y no tienen valor después de compartirlas. ¡Pero ahí están!",
+        "helpIntro": "Le ayudaremos a mantener su colección en forma con las siguientes opciones para Fotos Impresas y Digitales:",
+        "options": {
+          "methodology": "Seleccionar qué metodología usar",
+          "environment": "Configurar su entorno de computadora",
+          "folderStructure": "Crear una estructura de carpetas base para su colección",
+          "duplicates": "Encontrar duplicados",
+          "software": "Seleccionar software de gestión de fotos",
+          "tagging": "Etiquetar / Palabras clave de fotos",
+          "backup": "Procedimiento de respaldo"
+        }
+      },
+      "printed": {
+        "title": "Servicios de Organización de Fotos Impresas",
+        "intro": "Organizar una colección de fotos puede ser un proceso abrumador. Puede tener miles de fotos dispersas en su colección. Algunos álbumes pueden estar cayéndose a pedazos y sus preciosas fotos están pegadas en ellos. Puede tener muchos duplicados, fotos heredadas o fotos realmente malas. Puede tener muchos álbumes para descartar y organizar para finalmente darle sentido a su preciosa colección. Sus fotos son un testimonio de su vida. Por lo tanto, su colección de fotos es única y preciosa pero más importante, irremplazable.",
+        "assessment": "Se realiza una evaluación como primer paso para cada proyecto."
+      },
+      "cta": {
+        "title": "¿Listo para Organizar Sus Recuerdos?",
+        "subtitle": "Comience con una evaluación gratuita hoy"
+      }
+    },
+    "bringToLife": {
+      "metadata": {
+        "title": "Da Vida a Tus Recuerdos | Libros de Fotos y Presentaciones | Boca Raton",
+        "description": "Cree hermosos libros de fotos y presentaciones personalizadas con música. Transforme sus fotos digitales en recuerdos tangibles y presentaciones memorables."
+      },
+      "title": "Da Vida a Tus Recuerdos",
+      "intro1": "Vivimos en un mundo muy dinámico y exigente que siempre empuja a los miembros de la familia en diferentes direcciones. Solo hay pocas ocasiones durante el año (Navidad, Día de la Madre, Día del Padre) que reúnen a nuestra familia. Esas pocas ocasiones son las que crean recuerdos. Tal vez fue una reunión familiar, tal vez la fiesta de cumpleaños de su hijo, tal vez la graduación de su hijo, puede ser su aniversario, o incluso pueden ser recuerdos de cuando era joven... ¿No sería agradable tener esos recuerdos especiales disponibles cuando los necesita?",
+      "intro2": "Podemos dar vida a sus recuerdos en forma de un Libro de Fotos, o como una presentación. Además, proporcionamos nuestro servicio Cuente Su Historia en el que trabajamos con usted para combinar sus recuerdos como parte de las fotos en el Libro de Fotos o en la Presentación.",
+      "photoBook": {
+        "title": "Libro de Fotos",
+        "shareRemember": "¿Quiere compartir y recordar?",
+        "selectPhotos": "Seleccione sus fotos especiales.",
+        "letUsCreate": "Permítanos crear un hermoso Libro de Fotos para usted.",
+        "optionsTitle": "Diferentes opciones disponibles:",
+        "options": {
+          "cover": "Tipo de cubierta",
+          "paper": "Tipo de papel",
+          "design": "Páginas de diseño personalizado",
+          "tellStory": "Servicio Cuente Su Historia"
+        }
+      },
+      "slideshow": {
+        "title": "Presentación",
+        "intro": "¿Tiene una celebración especial?",
+        "selectPhotos": "Seleccione algunas fotos especiales y",
+        "letUsCreate": "Permítanos crear para usted una hermosa",
+        "withMusic": "presentación con transiciones y música.",
+        "options": {
+          "customization": "Personalización de paquete disponible",
+          "music": "Se usa música libre de regalías para presentaciones. Para usar su música, puede aplicar tarifa de regalías"
+        }
+      },
+      "expressFeelings": {
+        "title": "Exprese Sus Sentimientos",
+        "intro": "A veces el regalo más simple puede dar a alguien la mejor satisfacción. Nuestro servicio Exprese Sus Sentimientos puede dar a su ser querido ese placer combinando fotos de una manera elegante y hermosa.",
+        "transform": "Transforme sus recuerdos en hermosas letras, números y formas de fotos personalizadas",
+        "creativeArrangements": {
+          "title": "Arreglos Creativos de Fotos",
+          "description1": "Nos especializamos en crear collages de fotos únicos organizados en letras, números o formas personalizadas significativas. Perfecto para expresar amor, celebrar hitos o crear regalos únicos que serán atesorados para siempre.",
+          "description2": "Ya sea una inicial, una fecha especial o un diseño personalizado, organizaremos cuidadosamente sus fotos favoritas para crear una representación visual impresionante de sus recuerdos."
+        },
+        "whatWeOffer": {
+          "title": "Lo Que Ofrecemos",
+          "letters": "Letras e iniciales personalizadas llenas de fotos",
+          "numbers": "Números para aniversarios y cumpleaños",
+          "shapes": "Formas y diseños personalizados",
+          "printing": "Opciones de impresión y enmarcado profesional",
+          "sizes": "Múltiples opciones de tamaño disponibles"
+        },
+        "perfectFor": {
+          "title": "Ideas de Regalos Perfectos Para",
+          "wedding": "Regalos de boda",
+          "anniversary": "Celebraciones de aniversario",
+          "birthday": "Hitos de cumpleaños",
+          "parentsDay": "Día de la Madre y del Padre",
+          "graduation": "Celebraciones de graduación",
+          "retirement": "Fiestas de jubilación",
+          "baby": "Primer año del bebé",
+          "memorial": "Homenajes memoriales"
+        }
+      },
+      "cta": {
+        "title": "¿Listo para Dar Vida a Sus Recuerdos?",
+        "subtitle": "Cree hermosos libros de fotos o presentaciones hoy"
+      }
+    },
+    "allAboutPhotos": {
+      "metadata": {
+        "title": "Todo Sobre Fotos | Servicios de Restauración y Mejora | Boca Raton",
+        "description": "Servicios completos de restauración de fotos incluyendo reparación de fotos, eliminación de objetos y cirugía cosmética digital. Transforme fotos dañadas o anticuadas en hermosos recuerdos."
+      },
+      "title": "Todo Sobre Fotos",
+      "restoration": {
+        "title": "Restauración de Fotos",
+        "description": "Esas viejas fotos guardadas en cajas, con todos esos recuerdos. Como parte de nuestro servicio de restauración de fotos, podemos hacer que esas viejas fotos luzcan como nuevas, y como parte de nuestros servicios de escaneo, las llevamos al mundo digital para que las comparta con su familia."
+      },
+      "allAboutMe": {
+        "title": "Especial Para Mí",
+        "description": "Siempre hay esa foto donde desearía poder quitar algunas personas / objetos de la foto. Como parte de nuestros servicios de montaje de fotos, podemos hacer desaparecer personas y objetos."
+      },
+      "cosmeticSurgery": {
+        "title": "Cirugía Cosmética Digital",
+        "description": "Quiere que su foto luzca lo mejor posible. Nos aseguramos de eso. Como parte de nuestros servicios de restauración de fotos, podemos aplicar cirugía cosmética a su foto para quitar arrugas e imperfecciones."
+      },
+      "cta": {
+        "title": "¿Le Gusta Lo Que Ve?",
+        "subtitle": "Permítanos transformar sus fotos en hermosos recuerdos"
+      }
+    },
+    "all": {
+      "metadata": {
+        "title": "Todos los Servicios de Fotos | Escaneo, Organización y Restauración | Boca Raton, FL",
+        "description": "Servicios completos de preservación de fotos incluyendo escaneo, organización, restauración y libros de legado. Photo Manager profesional certificada sirviendo el sur de Florida. Recogida y entrega local disponible."
+      },
+      "hero": {
+        "title": "Todos los Servicios",
+        "subtitle": "Servicios profesionales de fotos para preservar, organizar y mejorar sus preciosos recuerdos"
+      },
+      "items": {
+        "scanPhotos": {
+          "title": "Escanee Sus Fotos Impresas",
+          "description": "Convierta sus fotos impresas en imágenes digitales de alta calidad. Preserve sus recuerdos para siempre con servicios de escaneo profesional."
+        },
+        "organize": {
+          "title": "Organice Sus Recuerdos",
+          "description": "Clasifique, categorice y organice sus fotos para fácil acceso. Cree un sistema que haga simple encontrar recuerdos."
+        },
+        "bringToLife": {
+          "title": "Da Vida a Tus Recuerdos",
+          "description": "Servicios profesionales de restauración de fotos. Repare fotos dañadas, descoloridas o rotas a su belleza original."
+        },
+        "allAboutPhotos": {
+          "title": "Todo Sobre Fotos",
+          "description": "Servicios completos de fotos incluyendo digitalización, mejora y soluciones de archivo."
+        },
+        "expressFeelings": {
+          "title": "Exprese Sus Sentimientos",
+          "description": "Cree regalos de fotos personalizados y presentaciones que expresen sus emociones y cuenten su historia."
+        },
+        "ourMission": {
+          "title": "Nuestra Misión de Negocio",
+          "description": "Conozca nuestro compromiso de preservar sus preciosos recuerdos con cuidado, calidad y dedicación."
+        }
+      },
+      "cta": {
+        "title": "¿Listo para Comenzar?",
+        "subtitle": "Contáctenos hoy para una consulta gratuita sobre sus necesidades de preservación de fotos",
+        "button": "Contáctenos Ahora"
+      }
+    },
+    "expressFeelings": {
+      "metadata": {
+        "title": "Exprese Sus Sentimientos | Regalos de Fotos Personalizados | Boca Raton FL",
+        "description": "Cree regalos de fotos únicos y diseños personalizados que expresen sus sentimientos. Perfecto para ocasiones especiales, celebraciones y regalos sentidos."
+      },
+      "title": "Exprese Sus Sentimientos",
+      "intro": "A veces el regalo más simple puede dar a alguien la mejor satisfacción. Nuestro servicio Exprese Sus Sentimientos puede dar a su ser querido ese placer combinando fotos de una manera elegante y hermosa.",
+      "transform": "Transforme sus recuerdos en hermosas letras, números y formas de fotos personalizadas",
+      "creativeArrangements": {
+        "title": "Arreglos Creativos de Fotos",
+        "description1": "Nos especializamos en crear collages de fotos únicos organizados en letras, números o formas personalizadas significativas. Perfecto para expresar amor, celebrar hitos o crear regalos únicos que serán atesorados para siempre.",
+        "description2": "Ya sea una inicial, una fecha especial o un diseño personalizado, organizaremos cuidadosamente sus fotos favoritas para crear una representación visual impresionante de sus recuerdos."
+      },
+      "whatWeOffer": {
+        "title": "Lo Que Ofrecemos",
+        "letters": "Letras e iniciales personalizadas llenas de fotos",
+        "numbers": "Números para aniversarios y cumpleaños",
+        "shapes": "Formas y diseños personalizados",
+        "printing": "Opciones de impresión y enmarcado profesional",
+        "sizes": "Múltiples opciones de tamaño disponibles"
+      },
+      "perfectFor": {
+        "title": "Ideas de Regalos Perfectos Para",
+        "wedding": "Regalos de boda",
+        "anniversary": "Celebraciones de aniversario",
+        "birthday": "Hitos de cumpleaños",
+        "parentsDay": "Día de la Madre y del Padre",
+        "graduation": "Celebraciones de graduación",
+        "retirement": "Fiestas de jubilación",
+        "baby": "Primer año del bebé",
+        "memorial": "Homenajes memoriales"
+      },
+      "cta": {
+        "title": "¿Listo para Expresar Sus Sentimientos?",
+        "subtitle": "Cree un regalo de fotos único que hable desde el corazón"
+      }
+    },
+    "ourMission": {
+      "metadata": {
+        "title": "Nuestro Negocio es Sobre Sus Recuerdos | Pictures With Magic",
+        "description": "Aprenda cómo le ayudamos a preservar, compartir y celebrar sus preciosos recuerdos a través de nuestros servicios de fotos personalizados."
+      },
+      "title": "¡Nuestro Negocio es Sobre Sus Recuerdos!",
+      "intro": "Hay muchos servicios que podemos proporcionar para abordar sus necesidades. Sin embargo, sentimos que se relacionará más si respondemos algunas preguntas comunes que las personas tienen cuando se trata de fotos y recuerdos. Aquí vamos:",
+      "scenarios": {
+        "wedding": {
+          "question": "Acabo de regresar de la boda de mi mejor amiga con mi familia, todos tomamos muchas fotos. Me gustaría darle a la pareja un bonito regalo usando las fotos que tomamos.",
+          "answer": "Es un sentimiento maravilloso revivir esos recuerdos de un evento especial. Nuestro servicio Da Vida a Tus Recuerdos reunirá esas fotos y proporcionará la opción de un Álbum de Fotos personalizado con leyendas contando su historia, o una Presentación personalizada con su música preferida.",
+          "ctaText": "Da Vida a Tus Recuerdos"
+        },
+        "niece": {
+          "question": "Mi sobrina se va a casar, quiero darle algo diferente que recordará para siempre.",
+          "answer": "A veces el regalo más simple puede dar a alguien la mejor satisfacción. Nuestro servicio Exprese Sus Sentimientos puede dar a su sobrina ese placer combinando fotos de una manera elegante y hermosa.",
+          "ctaText": "Exprese Sus Sentimientos"
+        },
+        "anniversary": {
+          "question": "Mis abuelos están celebrando su 50 aniversario, ¿qué puedo darles?",
+          "answer": "Hay tanto que puede hacer con solo una foto. Si es una foto antigua de su boda, podemos hacerla lucir como nueva usando nuestro servicio Como Nueva, y hacerlos lucir lo mejor con nuestra Cirugía Cosmética Digital. Imagine la cara de sus abuelos cuando les dé ese regalo.",
+          "ctaText": "Como Nueva"
+        }
+      },
+      "andMore": "Y más...",
+      "cta": {
+        "title": "¿Tiene una Pregunta Sobre Nuestros Servicios?",
+        "subtitle": "Estamos aquí para ayudarle a preservar y compartir sus preciosos recuerdos"
+      }
+    }
+  }
+}

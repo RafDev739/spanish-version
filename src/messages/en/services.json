@@ -1,0 +1,337 @@
+{
+  "services": {
+    "metadata": {
+      "title": "Photo Services | Scanning, Organization & Restoration | Boca Raton, FL",
+      "description": "Professional photo preservation services including scanning, organization, and restoration. Certified Photo Manager serving South Florida with local pickup & delivery."
+    },
+    "hero": {
+      "title": "Our Services",
+      "subtitle": "Transform your precious memories into organized, preserved treasures",
+      "description": "From scanning and organizing to restoring and creating custom albums, we offer comprehensive photo preservation services tailored to your needs."
+    },
+    "cards": {
+      "photoScanning": {
+        "title": "Photo Scanning",
+        "description": "Convert your printed photos to high-quality digital images"
+      },
+      "photoOrganization": {
+        "title": "Photo Organization",
+        "description": "Organize and categorize your memories for easy access"
+      },
+      "bringMemoriesToLife": {
+        "title": "Bring Your Memories to Life",
+        "description": "Photo books and video slideshows to share your story"
+      },
+      "allAboutPhotos": {
+        "title": "All About Photos",
+        "description": "Photo restoration, montage, and digital enhancement"
+      }
+    },
+    "viewAll": {
+      "title": "Looking for our complete catalog of services?",
+      "link": "View All Services"
+    },
+    "cta": {
+      "title": "Ready to Preserve Your Memories?",
+      "subtitle": "Get started today with a free consultation"
+    },
+    "common": {
+      "backToServices": "Back to Services",
+      "learnMore": "Learn More",
+      "whatWeOffer": "What We Offer",
+      "readyToGetStarted": "Ready to Get Started?",
+      "scheduleConsultation": "Schedule your free consultation today and let's preserve your precious memories together",
+      "photoGallery": "Photo Gallery",
+      "frequentlyAskedQuestions": "Frequently Asked Questions"
+    },
+    "scanPhotos": {
+      "metadata": {
+        "title": "Photo Scanning Services | 600 DPI Digital Conversion | Boca Raton",
+        "description": "Professional 600 DPI photo scanning services. Convert printed photos, slides, and negatives to high-quality digital images. Local pickup & delivery in Pinellas and Hillsborough counties."
+      },
+      "serviceName": "Photo Scanning",
+      "tagline": "Modernize your memories with professional digital conversion",
+      "summaryTitle": "Preserve Your Photos Digitally",
+      "summaryDescription": "Transform your printed photos into high-quality digital images that you can easily share, organize, and preserve for future generations. Our professional 600 DPI scanning ensures every detail is captured.",
+      "benefits": {
+        "share": "Share photos instantly with family and friends via email or social media",
+        "albums": "Create digital albums combining old and new memories",
+        "protect": "Protect against loss from fading, damage, or disasters",
+        "space": "Free up physical storage space while preserving memories",
+        "backups": "Easy backups to multiple locations for peace of mind"
+      },
+      "features": {
+        "highQuality": {
+          "title": "High-Quality 600 DPI Scanning",
+          "description": "Professional scanning at 600 DPI ensures crystal-clear digital images that capture every detail of your precious photos."
+        },
+        "localPickup": {
+          "title": "Local Pickup & Delivery",
+          "description": "No need to mail your irreplaceable photos. We offer convenient pickup and delivery in Pinellas and Hillsborough Counties."
+        },
+        "multiFormat": {
+          "title": "Multiple Format Support",
+          "description": "We scan loose photos (3x3 to 8x10), slides, negatives, and offer special services for fragile or oversized items."
+        },
+        "safeSecurity": {
+          "title": "Safe & Secure Handling",
+          "description": "Your photos are logged, tracked, and handled with the utmost care throughout the entire scanning process."
+        }
+      },
+      "faqs": {
+        "sizes": {
+          "question": "What photo sizes can you scan?",
+          "answer": "We scan loose photos from 3x3 to 8x10 inches at 600 DPI. For oversized, fragile, or specialty items, please contact us for a custom quote."
+        },
+        "time": {
+          "question": "How long does the scanning process take?",
+          "answer": "Turnaround time depends on the quantity of photos. During your free consultation, we will provide an estimated timeline for your specific project."
+        },
+        "organize": {
+          "question": "Do I need to organize my photos before scanning?",
+          "answer": "No! We scan photos in the order received. If you need organization services, we offer that as an additional service to sort, label, and categorize your collection."
+        },
+        "format": {
+          "question": "What format will I receive my scanned photos?",
+          "answer": "Scanned photos are delivered as high-quality JPEG files, organized in folders on a USB drive or via digital delivery, based on your preference."
+        },
+        "damaged": {
+          "question": "Can you handle damaged or fragile photos?",
+          "answer": "Yes! We have experience working with damaged and fragile photos. We offer special handling and can combine scanning with restoration services if needed."
+        }
+      },
+      "visualTitle": "Professional Scanning Equipment"
+    },
+    "organize": {
+      "metadata": {
+        "title": "Organize Your Memories | Photo Organization Services | Florida",
+        "description": "Professional photo organization for printed and digital collections. Certified Photo Manager helping you find, sort, and preserve 100+ years of memories. Serving South Florida."
+      },
+      "title": "Organize Your Memories",
+      "intro": "Your memories... They can be old printed photos given to you by your parents or relatives, stored in the garage or in the attic... They can be old films legacy of your old ancestors... They can be photos stored in your cameras or smartphones... They can be from your parent's wedding... They can be from your son's graduation... They can be photos stored in your computers... They can be from your work's Christmas party... They can be from when you were young... And more, and more, and more...",
+      "certifiedMember": "As a Certified Member of The Photo Managers, we use their methodologies and techniques to ensure that your photos are neatly catalogued, safe and accessible. Also, we provide with the training on how to organize photos using our techniques and methodologies.",
+      "iThinkICan": "I Think I Can. For those individuals that like to be involved in the whole organization process, we will work with them using the organization process.",
+      "beAllYours": "Be All Yours. For those busy individuals that do not have the time, we will organize their photos with minimal participation on their side.",
+      "digital": {
+        "title": "Digital Photos Organization Services",
+        "intro": "Your digital collection nowadays probably includes photos scattered between different devices and even in the cloud. With the aid of cloud phones as our primary camera, photos are stored everywhere; in social media, in photo streams, in evaluation memories and some others are just used them to illustrate something or share an idea or fact and have no value after we shared them. But there they are!",
+        "helpIntro": "We will help you to keep your collection in shape with the following options for Printed & Digital Photos:",
+        "options": {
+          "methodology": "Select which methodology to be used",
+          "environment": "Set up your computer environment",
+          "folderStructure": "Create a core Folder structure for your collection",
+          "duplicates": "Find duplicates",
+          "software": "Select photo management software",
+          "tagging": "Tag / Keyword photos",
+          "backup": "Backup procedure"
+        }
+      },
+      "printed": {
+        "title": "Printed Photos Organization Services",
+        "intro": "Organizing a photo collection can be a daunting process. You can have thousand of scattered photos in your collection. Some albums can be falling apart and your precious photos are stuck on them. You can have lots of duplicates, heritage photos or really good bad photos. You can have lots of albums to discard and organize to finally make sense of your precious collection. Your photos are a testimony of your life. Therefore, your collection of photos is unique and precious but more importantly, irreplaceable.",
+        "assessment": "An assessment is performed as a first step for every project."
+      },
+      "cta": {
+        "title": "Ready to Organize Your Memories?",
+        "subtitle": "Get started with a free assessment today"
+      }
+    },
+    "bringToLife": {
+      "metadata": {
+        "title": "Bring Your Memories to Life | Photo Books & Slideshows | Boca Raton",
+        "description": "Create beautiful photo books and custom slideshows with music. Transform your digital photos into tangible keepsakes and memorable presentations."
+      },
+      "title": "Bring Your Memories to Life",
+      "intro1": "We live in a very dynamic and demanding world that is always pushing family members in different directions. There are only few occasions during the year ( Christmas, Mother's Day, Father's Day ) that bring our family together. Those few occasions are the ones that create memories. Maybe it was a family gathering, maybe your son's birthday party, maybe your son's graduation, it may be your anniversary, or it may be even be memories from when you were young... Wouldn't it be nice to have those special memories available to you when you need them?",
+      "intro2": "We can bring your memories to life in the form of a Photo Book, or as a slideshow. In addition, we provide our Tell Your Story service in which we work with you to combine your memories as part of the photos in the Photo Book or in the Slideshow.",
+      "photoBook": {
+        "title": "Photo Book",
+        "shareRemember": "Do you want to share and remember?",
+        "selectPhotos": "Select your special photos.",
+        "letUsCreate": "Let us create a beautiful Photo Book for you.",
+        "optionsTitle": "Different options available:",
+        "options": {
+          "cover": "Cover type",
+          "paper": "Paper type",
+          "design": "Custom design pages",
+          "tellStory": "Tell Your Story service"
+        }
+      },
+      "slideshow": {
+        "title": "Slideshow",
+        "intro": "Do you have a special celebration?",
+        "selectPhotos": "Select some especial photos and",
+        "letUsCreate": "Let us create for you a beautiful",
+        "withMusic": "slideshow with transitions and music.",
+        "options": {
+          "customization": "Package Customization available",
+          "music": "Royalty free music is used for slide shows. To use your music, Royalty fee may apply"
+        }
+      },
+      "expressFeelings": {
+        "title": "Express Your Feelings",
+        "intro": "Sometimes the simplest gift can give somebody the best satisfaction. Our Express Your Feelings service can give your loved one that pleasure by just combining pictures in an elegant and beautiful way.",
+        "transform": "Transform your memories into beautiful custom photo letters, numbers, and shapes",
+        "creativeArrangements": {
+          "title": "Creative Photo Arrangements",
+          "description1": "We specialize in creating unique photo collages arranged into meaningful letters, numbers, or custom shapes. Perfect for expressing love, celebrating milestones, or creating one-of-a-kind gifts that will be treasured forever.",
+          "description2": "Whether it's an initial, a special date, or a custom design, we'll carefully arrange your favorite photos to create a stunning visual representation of your memories."
+        },
+        "whatWeOffer": {
+          "title": "What We Offer",
+          "letters": "Custom letters and initials filled with photos",
+          "numbers": "Numbers for anniversaries and birthdays",
+          "shapes": "Custom shapes and designs",
+          "printing": "Professional printing and framing options",
+          "sizes": "Multiple size options available"
+        },
+        "perfectFor": {
+          "title": "Perfect Gift Ideas For",
+          "wedding": "Wedding gifts",
+          "anniversary": "Anniversary celebrations",
+          "birthday": "Birthday milestones",
+          "parentsDay": "Mother's & Father's Day",
+          "graduation": "Graduation celebrations",
+          "retirement": "Retirement parties",
+          "baby": "Baby's first year",
+          "memorial": "Memorial tributes"
+        }
+      },
+      "cta": {
+        "title": "Ready to Bring Your Memories to Life?",
+        "subtitle": "Create beautiful photo books or slideshows today"
+      }
+    },
+    "allAboutPhotos": {
+      "metadata": {
+        "title": "All About Photos | Restoration & Enhancement Services | Boca Raton",
+        "description": "Comprehensive photo restoration services including photo repair, object removal, and cosmetic digital surgery. Transform damaged or outdated photos into beautiful memories."
+      },
+      "title": "All About Photos",
+      "restoration": {
+        "title": "Photo Restoration",
+        "description": "Those old photos stored in boxes, with all those memories. As part of our photo restoration service, we can make those old photos look as good as new, and as part of our scanning services, we bring them to the digital world for you to share with your family."
+      },
+      "allAboutMe": {
+        "title": "All About Me",
+        "description": "There is always that photo where you wish you could take away some persons / objects from the photo. As part of our photo montage services, we can make people and objects disappear."
+      },
+      "cosmeticSurgery": {
+        "title": "Cosmetic Digital Surgery",
+        "description": "You want your photo to look the best. We make sure of that. As part of our photo restoration services, we can apply cosmetic surgery to your photo to take away wrinkles and blemishes."
+      },
+      "cta": {
+        "title": "Love What You See?",
+        "subtitle": "Let us transform your photos into beautiful memories"
+      }
+    },
+    "all": {
+      "metadata": {
+        "title": "All Photo Services | Scanning, Organization & Restoration | Boca Raton, FL",
+        "description": "Comprehensive photo preservation services including scanning, organization, restoration, and legacy books. Professional certified Photo Manager serving South Florida. Local pickup & delivery available."
+      },
+      "hero": {
+        "title": "All Services",
+        "subtitle": "Professional photo services to preserve, organize, and enhance your precious memories"
+      },
+      "items": {
+        "scanPhotos": {
+          "title": "Scan Your Printed Photos",
+          "description": "Convert your printed photos to high-quality digital images. Preserve your memories forever with professional scanning services."
+        },
+        "organize": {
+          "title": "Organize Your Memories",
+          "description": "Sort, categorize, and organize your photos for easy access. Create a system that makes finding memories simple."
+        },
+        "bringToLife": {
+          "title": "Bring Your Memories to Life",
+          "description": "Professional photo restoration services. Repair damaged, faded, or torn photos to their original beauty."
+        },
+        "allAboutPhotos": {
+          "title": "All About Photos",
+          "description": "Comprehensive photo services including digitization, enhancement, and archival solutions."
+        },
+        "expressFeelings": {
+          "title": "Express Your Feelings",
+          "description": "Create personalized photo gifts and presentations that express your emotions and tell your story."
+        },
+        "ourMission": {
+          "title": "Our Business Mission",
+          "description": "Learn about our commitment to preserving your precious memories with care, quality, and dedication."
+        }
+      },
+      "cta": {
+        "title": "Ready to Get Started?",
+        "subtitle": "Contact us today for a free consultation about your photo preservation needs",
+        "button": "Contact Us Now"
+      }
+    },
+    "expressFeelings": {
+      "metadata": {
+        "title": "Express Your Feelings | Custom Photo Gifts | Boca Raton FL",
+        "description": "Create unique photo gifts and custom designs that express your feelings. Perfect for special occasions, celebrations, and heartfelt presents."
+      },
+      "title": "Express Your Feelings",
+      "intro": "Sometimes the simplest gift can give somebody the best satisfaction. Our Express Your Feelings service can give your loved one that pleasure by just combining pictures in an elegant and beautiful way.",
+      "transform": "Transform your memories into beautiful custom photo letters, numbers, and shapes",
+      "creativeArrangements": {
+        "title": "Creative Photo Arrangements",
+        "description1": "We specialize in creating unique photo collages arranged into meaningful letters, numbers, or custom shapes. Perfect for expressing love, celebrating milestones, or creating one-of-a-kind gifts that will be treasured forever.",
+        "description2": "Whether it's an initial, a special date, or a custom design, we'll carefully arrange your favorite photos to create a stunning visual representation of your memories."
+      },
+      "whatWeOffer": {
+        "title": "What We Offer",
+        "letters": "Custom letters and initials filled with photos",
+        "numbers": "Numbers for anniversaries and birthdays",
+        "shapes": "Custom shapes and designs",
+        "printing": "Professional printing and framing options",
+        "sizes": "Multiple size options available"
+      },
+      "perfectFor": {
+        "title": "Perfect Gift Ideas For",
+        "wedding": "Wedding gifts",
+        "anniversary": "Anniversary celebrations",
+        "birthday": "Birthday milestones",
+        "parentsDay": "Mother's & Father's Day",
+        "graduation": "Graduation celebrations",
+        "retirement": "Retirement parties",
+        "baby": "Baby's first year",
+        "memorial": "Memorial tributes"
+      },
+      "cta": {
+        "title": "Ready to Express Your Feelings?",
+        "subtitle": "Create a one-of-a-kind photo gift that speaks from the heart"
+      }
+    },
+    "ourMission": {
+      "metadata": {
+        "title": "Our Business is About Your Memories | Pictures With Magic",
+        "description": "Learn how we help you preserve, share, and celebrate your precious memories through our personalized photo services."
+      },
+      "title": "Our Business is About Your Memories!",
+      "intro": "There are many services we can provide to address your needs. However, we felt you will relate more if we answer some common questions people have when it comes to photos and memories. Here we go:",
+      "scenarios": {
+        "wedding": {
+          "question": "I just came from my best friend wedding with my family, we all took lots of photos. I would like to give the couple a nice present using the photos we took.",
+          "answer": "It is a wonderful feeling to relive those memories from a special event. Our Bring Your Memories to Life service will gather those photos and provide with the option of a customized Photo Album with captions telling your story, or a customized Slide Show with your preferred music.",
+          "ctaText": "Bring Your Memories to Life"
+        },
+        "niece": {
+          "question": "My niece is getting married, I want to give her something different that she will remember forever.",
+          "answer": "Sometimes the simplest gift can give somebody the best satisfaction. Our Express Your Feelings service can give your niece that pleasure by just combining pictures in a elegant and beautiful way.",
+          "ctaText": "Express Your Feelings"
+        },
+        "anniversary": {
+          "question": "My grandparents are celebrating their 50th anniversary, what can I give them?",
+          "answer": "There is so much you can do with just one photo. If it is an old photo from their wedding, we can make it look like new using our As Good As New service, and make them look their best with our Cosmetic Digital Surgery. Imagine your grandparents face when you give them that gift.",
+          "ctaText": "As Good As New"
+        }
+      },
+      "andMore": "And some more...",
+      "cta": {
+        "title": "Have a Question About Our Services?",
+        "subtitle": "We're here to help you preserve and share your precious memories"
+      }
+    }
+  }
+}
