@@ -1,107 +1,107 @@
 export interface NavItem {
-  label: string;
+  labelKey: string;
   href: string;
   submenu?: NavItem[];
 }
 
 export const mainNavigation: NavItem[] = [
   {
-    label: 'Services',
+    labelKey: 'navigation.services',
     href: '/services',
     submenu: [
       {
-        label: 'Photo Scanning',
+        labelKey: 'navigation.submenu.photoScanning',
         href: '/services/scan-photos',
       },
       {
-        label: 'Photo Organization',
+        labelKey: 'navigation.submenu.photoOrganization',
         href: '/services/organize',
       },
       {
-        label: 'Bring Your Memories to Life',
+        labelKey: 'navigation.submenu.bringMemoriesToLife',
         href: '/services/bring-to-life',
       },
       {
-        label: 'All About Photos',
+        labelKey: 'navigation.submenu.allAboutPhotos',
         href: '/services/all-about-photos',
       },
       {
-        label: 'View All Services',
+        labelKey: 'navigation.submenu.viewAllServices',
         href: '/services/all',
       },
     ],
   },
   {
-    label: 'Photo Galleries',
+    labelKey: 'navigation.photoGalleries',
     href: '/galleries',
     submenu: [
       {
-        label: 'Restorations',
+        labelKey: 'navigation.submenu.restorations',
         href: '/galleries/restorations',
       },
       {
-        label: 'Alterations',
+        labelKey: 'navigation.submenu.alterations',
         href: '/galleries/alterations',
       },
       {
-        label: 'Organization',
+        labelKey: 'navigation.submenu.organization',
         href: '/galleries/organization',
       },
       {
-        label: 'Express Your Feelings',
+        labelKey: 'navigation.submenu.expressYourFeelings',
         href: '/galleries/express-feelings',
       },
       {
-        label: 'Photo Albums',
+        labelKey: 'navigation.submenu.photoAlbums',
         href: '/galleries/albums',
       },
       {
-        label: 'View All',
+        labelKey: 'navigation.submenu.viewAll',
         href: '/galleries',
       },
     ],
   },
   {
-    label: 'Process',
+    labelKey: 'navigation.process',
     href: '/process',
     submenu: [
       {
-        label: 'How It Works',
+        labelKey: 'navigation.submenu.howItWorks',
         href: '/process#how-it-works',
       },
       {
-        label: 'Workshops',
+        labelKey: 'navigation.submenu.workshops',
         href: '/training',
       },
       {
-        label: 'Resources',
+        labelKey: 'navigation.submenu.resources',
         href: '/resources',
       },
     ],
   },
   {
-    label: 'Reviews',
+    labelKey: 'navigation.reviews',
     href: '/testimonials',
   },
   {
-    label: 'Contact',
+    labelKey: 'navigation.contact',
     href: '/contact',
   },
 ];
 
 export const footerNavigation = {
   services: [
-    { label: 'Photo Scanning', href: '/services/scan-photos' },
-    { label: 'Photo Organization', href: '/services/organize' },
-    { label: 'Bring Your Memories to Life', href: '/services/bring-to-life' },
-    { label: 'All About Photos', href: '/services/all-about-photos' },
-    { label: 'View All Services', href: '/services/all' },
+    { labelKey: 'navigation.submenu.photoScanning', href: '/services/scan-photos' },
+    { labelKey: 'navigation.submenu.photoOrganization', href: '/services/organize' },
+    { labelKey: 'navigation.submenu.bringMemoriesToLife', href: '/services/bring-to-life' },
+    { labelKey: 'navigation.submenu.allAboutPhotos', href: '/services/all-about-photos' },
+    { labelKey: 'navigation.submenu.viewAllServices', href: '/services/all' },
   ],
   quickLinks: [
-    { label: 'Photo Galleries', href: '/galleries' },
-    { label: 'Process', href: '/process' },
-    { label: 'Reviews', href: '/testimonials' },
-    { label: 'About Us', href: '/about' },
-    { label: 'Contact', href: '/contact' },
+    { labelKey: 'navigation.photoGalleries', href: '/galleries' },
+    { labelKey: 'navigation.process', href: '/process' },
+    { labelKey: 'navigation.reviews', href: '/testimonials' },
+    { labelKey: 'navigation.aboutUs', href: '/about' },
+    { labelKey: 'navigation.contact', href: '/contact' },
   ],
 };

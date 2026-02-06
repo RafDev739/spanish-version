@@ -1,8 +1,6 @@
 import type { Metadata } from "next";
 import { Inter, Playfair_Display } from "next/font/google";
 import "./globals.css";
-import Header from "@/components/layout/Header";
-import Footer from "@/components/layout/Footer";
 import { siteConfig } from "@/config/site";
 import { LocalBusinessSchema, OrganizationSchema, WebSiteSchema } from "@/components/seo/StructuredData";
 
@@ -55,24 +53,20 @@ export const metadata: Metadata = {
   },
 };
 
-export default function RootLayout({
-  children,
-}: Readonly<{
+type Props = {
   children: React.ReactNode;
-}>) {
+};
+
+export default function RootLayout({ children }: Props) {
   return (
-    <html lang="en" className={`${inter.variable} ${playfair.variable}`} style={{ colorScheme: 'light' }}>
+    <html className={`${inter.variable} ${playfair.variable}`} style={{ colorScheme: 'light' }} suppressHydrationWarning>
       <head>
         <LocalBusinessSchema />
         <OrganizationSchema />
         <WebSiteSchema />
       </head>
       <body className="antialiased flex flex-col min-h-screen">
-        <Header />
-        <main id="main-content" className="flex-1 focus:outline-none" tabIndex={-1}>
-          {children}
-        </main>
-        <Footer />
+        {children}
       </body>
     </html>
   );

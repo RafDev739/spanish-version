@@ -1,5 +1,7 @@
-import Link from 'next/link';
-import { siteConfig } from '@/config/site';
+'use client';
+
+import { Link } from '@/i18n/navigation';
+import { useTranslations } from 'next-intl';
 
 interface CTAButtonProps {
   variant?: 'primary' | 'secondary' | 'outline';
@@ -18,6 +20,8 @@ export default function CTAButton({
   className = '',
   onClick,
 }: CTAButtonProps) {
+  const t = useTranslations('common.cta');
+
   const baseStyles = 'inline-flex items-center justify-center font-medium rounded-lg transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-offset-2';
 
   const variantStyles = {
@@ -34,7 +38,7 @@ export default function CTAButton({
 
   const combinedClassName = `${baseStyles} ${variantStyles[variant]} ${sizeStyles[size]} ${className}`;
 
-  const buttonContent = children || siteConfig.cta.primary;
+  const buttonContent = children || t('primary');
 
   if (onClick) {
     return (

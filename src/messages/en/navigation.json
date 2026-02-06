@@ -1,0 +1,26 @@
+{
+  "navigation": {
+    "services": "Services",
+    "photoGalleries": "Photo Galleries",
+    "process": "Process",
+    "reviews": "Reviews",
+    "contact": "Contact",
+    "aboutUs": "About Us",
+    "submenu": {
+      "photoScanning": "Photo Scanning",
+      "photoOrganization": "Photo Organization",
+      "bringMemoriesToLife": "Bring Your Memories to Life",
+      "allAboutPhotos": "All About Photos",
+      "viewAllServices": "View All Services",
+      "restorations": "Restorations",
+      "alterations": "Alterations",
+      "organization": "Organization",
+      "expressYourFeelings": "Express Your Feelings",
+      "photoAlbums": "Photo Albums",
+      "viewAll": "View All",
+      "howItWorks": "How It Works",
+      "workshops": "Workshops",
+      "resources": "Resources"
+    }
+  }
+}

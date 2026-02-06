@@ -1,0 +1,93 @@
+{
+  "contact": {
+    "metadata": {
+      "title": "Reserve Su Consulta Gratis | Pictures With Magic",
+      "description": "Programe una consulta gratuita y sin compromiso para servicios de escaneo, organización y restauración de fotos. Sirviendo los condados de Palm Beach, Broward, Pinellas e Hillsborough."
+    },
+    "hero": {
+      "title": "Reserve Su Consulta Gratis",
+      "subtitle": "Hablemos sobre cómo podemos ayudarle a preservar sus preciosos recuerdos"
+    },
+    "form": {
+      "title": "Cuéntenos Sobre Su Proyecto",
+      "subtitle": "Complete el formulario y le responderemos dentro de 24 horas.",
+      "fields": {
+        "name": "Nombre",
+        "namePlaceholder": "Su nombre",
+        "email": "Correo Electrónico",
+        "emailPlaceholder": "su@email.com",
+        "phone": "Teléfono",
+        "phonePlaceholder": "(555) 123-4567",
+        "service": "Servicio de Interés",
+        "servicePlaceholder": "Seleccione un servicio",
+        "serviceOptions": {
+          "scanning": "Escaneo de Fotos",
+          "organization": "Organización de Fotos",
+          "restoration": "Restauración de Fotos",
+          "albums": "Álbumes de Fotos",
+          "workshop": "Talleres",
+          "other": "Otro"
+        },
+        "preferredContact": "Método de Contacto Preferido",
+        "preferredContactEmail": "Correo",
+        "preferredContactPhone": "Teléfono",
+        "bestTime": "Mejor Hora para Contactar",
+        "bestTimePlaceholder": "Seleccione una hora",
+        "bestTimeOptions": {
+          "morning": "Mañana (9 AM - 12 PM)",
+          "afternoon": "Tarde (12 PM - 5 PM)",
+          "evening": "Noche (5 PM - 6 PM)",
+          "anytime": "Cualquier hora"
+        },
+        "estimatedPhotos": "Número Estimado de Fotos",
+        "estimatedPhotosPlaceholder": "Seleccione un rango",
+        "estimatedPhotosOptions": {
+          "less100": "Menos de 100",
+          "100to500": "100 - 500",
+          "500to1000": "500 - 1,000",
+          "1000to5000": "1,000 - 5,000",
+          "5000plus": "Más de 5,000",
+          "notSure": "No estoy seguro"
+        },
+        "message": "Mensaje",
+        "messagePlaceholder": "Cuéntenos sobre su proyecto..."
+      },
+      "submit": "Enviar Mensaje",
+      "submitting": "Enviando...",
+      "required": "Campos requeridos. Le responderemos dentro de 24 horas.",
+      "success": {
+        "title": "¡Mensaje enviado exitosamente!",
+        "message": "Gracias por contactarnos. Le responderemos dentro de 24 horas."
+      },
+      "error": {
+        "title": "No se pudo enviar el mensaje",
+        "generic": "Algo salió mal. Por favor intente de nuevo.",
+        "network": "Error de red. Por favor verifique su conexión e intente de nuevo."
+      },
+      "validation": {
+        "nameRequired": "El nombre es requerido",
+        "emailRequired": "El correo electrónico es requerido",
+        "emailInvalid": "Por favor ingrese un correo electrónico válido",
+        "messageRequired": "El mensaje es requerido",
+        "contactMethodRequired": "Por favor seleccione un método de contacto preferido"
+      }
+    },
+    "whatToExpect": {
+      "title": "Qué Esperar",
+      "items": {
+        "freeConsultation": "Consulta gratuita de 15-30 minutos",
+        "noObligation": "Presupuesto sin compromiso",
+        "personalizedPlan": "Plan de preservación personalizado",
+        "flexibleScheduling": "Opciones de horario flexible"
+      }
+    },
+    "quickContact": {
+      "title": "¿Prefiere Hablar?",
+      "callUs": "Llámenos",
+      "emailUs": "Escríbanos"
+    },
+    "faq": {
+      "title": "Preguntas Frecuentes"
+    }
+  }
+}

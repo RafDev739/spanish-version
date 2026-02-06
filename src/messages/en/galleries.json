@@ -1,0 +1,43 @@
+{
+  "galleries": {
+    "metadata": {
+      "title": "Photo Galleries | Before & After Examples | Restoration & Organization",
+      "description": "Browse our photo restoration, alteration, and organization gallery. See real examples of photo preservation, legacy books, and custom memory projects from Pictures With Magic."
+    },
+    "hero": {
+      "title": "Photo Galleries",
+      "subtitle": "Explore our portfolio of photo restoration, organization, and enhancement projects"
+    },
+    "items": {
+      "alterations": {
+        "title": "Alterations Gallery",
+        "description": "See examples of photo enhancements and creative alterations",
+        "count": "25+ photos"
+      },
+      "restorations": {
+        "title": "Restorations",
+        "description": "Before and after examples of our photo restoration work",
+        "count": "30+ photos"
+      },
+      "organization": {
+        "title": "Photo Organization",
+        "description": "Examples of organized photo collections and digital albums",
+        "count": "20+ photos"
+      },
+      "expressFeelings": {
+        "title": "Express Your Feelings",
+        "description": "Custom photo gifts, presentations, and creative projects",
+        "count": "15+ photos"
+      },
+      "albums": {
+        "title": "Photo Albums",
+        "description": "Beautiful photo albums and memory books we've created",
+        "count": "18+ photos"
+      }
+    },
+    "cta": {
+      "title": "Ready to Preserve Your Memories?",
+      "subtitle": "Let us help you create beautiful results like these"
+    }
+  }
+}

@@ -1,9 +1,18 @@
-import Link from 'next/link';
+'use client';
+
+import { Link } from '@/i18n/navigation';
+import { useTranslations } from 'next-intl';
 import { siteConfig } from '@/config/site';
 import { footerNavigation } from '@/config/navigation';
 
 export default function Footer() {
   const currentYear = new Date().getFullYear();
+  const t = useTranslations();
+  const tFooter = useTranslations('common.footer');
+
+  const getLabel = (labelKey: string) => {
+    return t(labelKey);
+  };
 
   return (
     <footer className="bg-neutral-900 text-neutral-300">
@@ -15,7 +24,7 @@ export default function Footer() {
               {siteConfig.name}
             </h3>
             <p className="text-sm italic text-neutral-400">
-              Preserving memories for generations
+              {t('common.tagline')}
             </p>
 
             {/* Service Area */}
@@ -25,7 +34,7 @@ export default function Footer() {
                   <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
                   </svg>
-                  Local pickup & delivery available
+                  {tFooter('localPickupDelivery')}
                 </p>
               </div>
             )}
@@ -64,7 +73,7 @@ export default function Footer() {
           {/* Services */}
           <div>
             <h4 className="text-white text-sm font-semibold mb-4 uppercase tracking-wider">
-              Services
+              {tFooter('services')}
             </h4>
             <ul className="space-y-2">
               {footerNavigation.services.map((link) => (
@@ -73,7 +82,7 @@ export default function Footer() {
                     href={link.href}
                     className="text-sm hover:text-primary transition-colors"
                   >
-                    {link.label}
+                    {getLabel(link.labelKey)}
                   </Link>
                 </li>
               ))}
@@ -83,7 +92,7 @@ export default function Footer() {
           {/* Quick Links */}
           <div>
             <h4 className="text-white text-sm font-semibold mb-4 uppercase tracking-wider">
-              Quick Links
+              {tFooter('quickLinks')}
             </h4>
             <ul className="space-y-2">
               {footerNavigation.quickLinks.map((link) => (
@@ -92,7 +101,7 @@ export default function Footer() {
                     href={link.href}
                     className="text-sm hover:text-accent transition-colors"
                   >
-                    {link.label}
+                    {getLabel(link.labelKey)}
                   </Link>
                 </li>
               ))}
@@ -102,7 +111,7 @@ export default function Footer() {
           {/* Connect */}
           <div>
             <h4 className="text-white text-sm font-semibold mb-4 uppercase tracking-wider">
-              Connect
+              {tFooter('connect')}
             </h4>
             <ul className="space-y-3">
               <li>
@@ -128,10 +137,10 @@ export default function Footer() {
                 </a>
               </li>
               <li className="text-sm text-neutral-400 pt-2">
-                <p className="font-medium text-neutral-300 mb-1">Business Hours:</p>
-                <p>Mon-Fri: 9am-6pm</p>
-                <p>Sat: 10am-4pm</p>
-                <p>Sun: Closed</p>
+                <p className="font-medium text-neutral-300 mb-1">{tFooter('businessHours')}</p>
+                <p>{tFooter('monFri')}</p>
+                <p>{tFooter('sat')}</p>
+                <p>{tFooter('sun')}</p>
               </li>
             </ul>
           </div>
@@ -141,14 +150,14 @@ export default function Footer() {
         <div className="mt-12 pt-8 border-t border-neutral-800">
           <div className="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
             <p className="text-sm">
-              © {currentYear} {siteConfig.name}. All rights reserved.
+              {tFooter('copyright', { year: currentYear, name: siteConfig.name })}
             </p>
             <div className="flex space-x-6 text-sm">
               <Link href="/privacy" className="hover:text-primary transition-colors">
-                Privacy Policy
+                {tFooter('privacyPolicy')}
               </Link>
               <Link href="/terms" className="hover:text-primary transition-colors">
-                Terms of Service
+                {tFooter('termsOfService')}
               </Link>
             </div>
           </div>

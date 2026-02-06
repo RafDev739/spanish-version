@@ -1,0 +1,26 @@
+{
+  "navigation": {
+    "services": "Servicios",
+    "photoGalleries": "Galerías de Fotos",
+    "process": "Proceso",
+    "reviews": "Reseñas",
+    "contact": "Contacto",
+    "aboutUs": "Nosotros",
+    "submenu": {
+      "photoScanning": "Escaneo de Fotos",
+      "photoOrganization": "Organización de Fotos",
+      "bringMemoriesToLife": "Da Vida a Tus Recuerdos",
+      "allAboutPhotos": "Todo Sobre Fotos",
+      "viewAllServices": "Ver Todos los Servicios",
+      "restorations": "Restauraciones",
+      "alterations": "Alteraciones",
+      "organization": "Organización",
+      "expressYourFeelings": "Expresa Tus Sentimientos",
+      "photoAlbums": "Álbumes de Fotos",
+      "viewAll": "Ver Todo",
+      "howItWorks": "Cómo Funciona",
+      "workshops": "Talleres",
+      "resources": "Recursos"
+    }
+  }
+}

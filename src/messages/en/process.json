@@ -1,0 +1,91 @@
+{
+  "process": {
+    "metadata": {
+      "title": "Our Process | How It Works | Pictures With Magic",
+      "description": "Learn how we preserve your precious memories through our simple 3-step process. From free consultation to organized, preserved photos - we handle everything with care."
+    },
+    "hero": {
+      "title": "How It Works",
+      "subtitle": "Our simple, professional process ensures your precious memories are preserved with care"
+    },
+    "intro": {
+      "title": "Simple, Professional, and Personalized",
+      "description": "After our initial complimentary phone call, I have a discovery session with you to make an inventory of the material and have a better idea of the size of the collection and types of media in it. After the discovery session, I prepare a plan and send it to you for approval."
+    },
+    "printedPhotos": {
+      "title": "Printed Photos",
+      "steps": {
+        "organize": {
+          "title": "Organize",
+          "description": "Work together to decide how you'd like your photos organized. I work in sessions of 3-4 hours each to organize your photos, dismount albums, unframe photos, and sort by date, event, or person until the organizing phase is complete."
+        },
+        "digitize": {
+          "title": "Digitize",
+          "description": "Together we select which photos will be scanned. Professional high-resolution scanning preserves every detail. Photos are organized digitally in folders following the agreed order, with consistent naming conventions. The price of scanning is separate from the sessions."
+        },
+        "store": {
+          "title": "Store",
+          "description": "Physical photos are carefully placed into acid-free archival boxes for long-term preservation. Digital copies are saved to an External Hard Drive. The size of archival boxes and EHD depends on your collection size. (Archival boxes and EHD are priced separately.)"
+        }
+      }
+    },
+    "digitalPhotos": {
+      "title": "Digital Photos",
+      "steps": {
+        "plan": {
+          "title": "Plan",
+          "description": "I prepare a detailed plan and scope of the project based on the tasks involved. Together we review and decide on the plan of action tailored to your digital photo collection needs."
+        },
+        "organize": {
+          "title": "Organize",
+          "description": "Working in sessions, I perform tasks such as: culling (removing duplicates and unwanted photos), de-duplication, organizing into logical folder structures, and adding metadata or tags for easy searching."
+        },
+        "backup": {
+          "title": "Back Up",
+          "description": "Your organized digital collection is securely backed up. Files are delivered on an External Hard Drive or cloud storage of your choice. I provide guidance on maintaining a reliable backup strategy (3-2-1 rule: 3 copies, 2 different media types, 1 offsite)."
+        }
+      }
+    },
+    "photoAlbums": {
+      "title": "Photo Albums",
+      "steps": {
+        "design": {
+          "title": "Design",
+          "description": "We work together to decide the theme, size, and style of your photo book. You select the photos to include. I help curate the best images and suggest layouts that tell your story beautifully."
+        },
+        "review": {
+          "title": "Review",
+          "description": "Continuous reviews are made with you throughout the design process. Necessary adjustments are incorporated. If modifications result in a change to the approved project scope, there may be an additional charge."
+        },
+        "deliver": {
+          "title": "Deliver",
+          "description": "Once approved, the album is sent to the printing company selected with you. The price of printing depends on the printer chosen and does not depend on Pictures With Magic. Your finished album is delivered ready to enjoy and share."
+        }
+      }
+    },
+    "additionalHelp": {
+      "title": "Additional Ways We Can Help",
+      "workshops": {
+        "title": "Workshops & Training",
+        "description": "Learn to organize your own photos with our hands-on workshops. Perfect for DIY enthusiasts who want expert guidance.",
+        "items": {
+          "savePhotosDay": "Save Your Photos Day",
+          "sipAndSort": "Sip & Sort Workshop"
+        }
+      },
+      "resources": {
+        "title": "Helpful Resources",
+        "description": "Access our library of guides, tips, and best practices for photo preservation and organization.",
+        "items": {
+          "preservationTips": "Photo Preservation Tips",
+          "organizationBestPractices": "Organization Best Practices",
+          "digitalStorageGuide": "Digital Storage Guide"
+        }
+      }
+    },
+    "cta": {
+      "title": "Ready to Get Started?",
+      "subtitle": "Let's preserve your precious memories together"
+    }
+  }
+}

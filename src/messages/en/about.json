@@ -1,0 +1,68 @@
+{
+  "about": {
+    "metadata": {
+      "title": "About Us",
+      "description": "Meet Milagros 'Mili' Parra Castro, certified Photo Manager and founder of Pictures With Magic in Boca Raton, FL. Bilingual photo organization and preservation services."
+    },
+    "hero": {
+      "title": "About Us",
+      "subtitle": "Passionate about preserving your precious memories"
+    },
+    "introduction": {
+      "title": "Meet Milagros \"Mili\" Parra Castro",
+      "content": "Originally from Caracas, Venezuela, I was born in a big family with many beautiful traditions. I have three wonderful children and four adorable grandchildren. My love for photography and preserving memories has been a lifelong passion that I've turned into my mission."
+    },
+    "journey": {
+      "title": "My Journey",
+      "content1": "In 2010, I founded Pictures With Magic just to discover that people needed a lot of help finding and organizing their photos. In 2012, I attended a NAPO (National Association of Productivity & Organizing Professionals) meeting where a photo organizer was presenting. That was a big AHA! moment for me.",
+      "content2": "I became an active member of The Photo Managers (formerly known as the Association of Personal Photo Organizers - APPO) in 2012. By 2013, I got my APPO certification and renewed it in 2020 as a Certified Photo Manager."
+    },
+    "credentials": {
+      "title": "Professional Credentials",
+      "certifiedPhotoManager": "Certified Photo Manager - The Photo Managers (2020)",
+      "appoCertification": "APPO Certification - Association of Personal Photo Organizers (2013)",
+      "activeMember": "Active Member - The Photo Managers Association (since 2012)",
+      "participant": "Participant - Save Your Photos Month Alliance",
+      "bilingual": "Bilingual Services - English & Spanish"
+    },
+    "book": {
+      "title": "Published Author",
+      "content": "In 2019, I decided to write a book in Spanish to help Spanish-speaking families preserve their memories. It was published in September 2020 on Amazon: \"Una Foto... Y la vida resplandece de nuevo\" (A Photo... And life shines again). The book shares my passion for photo preservation and provides practical guidance for organizing family memories."
+    },
+    "mission": {
+      "title": "Our Mission",
+      "content": "To help families preserve their precious memories for generations to come. Whether you have boxes of old prints, slides, or digital files scattered across multiple devices, Pictures With Magic is here to bring order, beauty, and accessibility to your photo collection. We understand that your photos aren't just images—they're your family's legacy."
+    },
+    "whyChoose": {
+      "title": "Why Choose Pictures With Magic?",
+      "professionalCertification": {
+        "title": "Professional Certification",
+        "description": "Certified Photo Manager with specialized training in preservation"
+      },
+      "experience": {
+        "title": "14+ Years Experience",
+        "description": "Since 2010, helping families preserve their memories"
+      },
+      "bilingual": {
+        "title": "Bilingual Services",
+        "description": "Full services available in English and Spanish"
+      },
+      "personalTouch": {
+        "title": "Personal Touch",
+        "description": "Customized solutions for your unique family story"
+      },
+      "secureAndTrusted": {
+        "title": "Secure & Trusted",
+        "description": "Safe handling of your irreplaceable memories"
+      },
+      "localService": {
+        "title": "Local Service",
+        "description": "Serving Palm Beach, Broward, Pinellas & Hillsborough counties"
+      }
+    },
+    "cta": {
+      "ready": "Ready to preserve your family's precious memories?",
+      "button": "Get in Touch Today"
+    }
+  }
+}

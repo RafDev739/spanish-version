@@ -1,0 +1,60 @@
+{
+  "common": {
+    "siteName": "Pictures With Magic",
+    "tagline": "Preservando recuerdos para generaciones",
+    "cta": {
+      "primary": "Reservar Consulta Gratis",
+      "secondary": "Comenzar",
+      "seeOurWork": "Ver Nuestro Trabajo",
+      "learnMore": "Más Información",
+      "viewGallery": "Ver Galería",
+      "viewAllServices": "Ver Todos los Servicios",
+      "getInTouch": "Contáctenos",
+      "contactUs": "Contáctenos",
+      "viewOurServices": "Ver Nuestros Servicios",
+      "exploreResources": "Explorar Recursos",
+      "visitWebsite": "Visitar Sitio Web"
+    },
+    "accessibility": {
+      "skipToContent": "Saltar al contenido",
+      "openMenu": "Abrir menú",
+      "closeMenu": "Cerrar menú",
+      "toggleSubmenu": "Alternar submenú de {item}"
+    },
+    "footer": {
+      "services": "Servicios",
+      "quickLinks": "Enlaces Rápidos",
+      "connect": "Conectar",
+      "businessHours": "Horario de Atención",
+      "monFri": "Lun-Vie: 9am-6pm",
+      "sat": "Sáb: 10am-4pm",
+      "sun": "Dom: Cerrado",
+      "copyright": "© {year} {name}. Todos los derechos reservados.",
+      "privacyPolicy": "Política de Privacidad",
+      "termsOfService": "Términos de Servicio",
+      "localPickupDelivery": "Recogida y entrega local disponible"
+    },
+    "whyChooseUs": {
+      "title": "¿Por Qué Elegir Pictures With Magic?",
+      "subtitle": "Servicio profesional con un toque personal",
+      "professionalQuality": "Calidad Profesional",
+      "professionalQualityDesc": "Escaneo de alta resolución y técnicas expertas de restauración",
+      "safeSecure": "Seguro y Protegido",
+      "safeSecureDesc": "Sus preciosos recuerdos se manejan con cuidado y seguridad",
+      "fastTurnaround": "Entrega Rápida",
+      "fastTurnaroundDesc": "Servicio eficiente sin comprometer la calidad",
+      "personalService": "Servicio Personal",
+      "personalServiceDesc": "Consulta personalizada y soluciones a medida"
+    },
+    "readyToPreserve": {
+      "title": "¿Listo para Preservar Sus Recuerdos?",
+      "subtitle": "Comience hoy con una consulta gratuita"
+    },
+    "languageSwitcher": {
+      "english": "EN",
+      "spanish": "ES",
+      "switchToEnglish": "Switch to English",
+      "switchToSpanish": "Cambiar a Español"
+    }
+  }
+}

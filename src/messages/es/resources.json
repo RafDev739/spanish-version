@@ -1,0 +1,81 @@
+{
+  "resources": {
+    "metadata": {
+      "title": "Recursos",
+      "description": "Herramientas, software y productos recomendados para organización, preservación y almacenamiento de archivo de fotos de Pictures With Magic."
+    },
+    "hero": {
+      "title": "Recursos Recomendados",
+      "subtitle": "Herramientas y productos profesionales en los que confiamos para la preservación de fotos"
+    },
+    "products": {
+      "title": "Productos y Servicios Recomendados",
+      "subtitle": "Estas son las herramientas y productos que usamos personalmente y recomendamos a nuestros clientes para organización, preservación y proyectos creativos de fotos.",
+      "affiliateDisclosure": "Algunos de los enlaces en esta página son enlaces de afiliados. Esto significa que podemos ganar una pequeña comisión si realiza una compra a través de estos enlaces, sin costo adicional para usted. Solo recomendamos productos y servicios que usamos personalmente y creemos que beneficiarán a nuestros clientes.",
+      "keyBenefits": "Beneficios Clave:",
+      "exclusiveDiscount": "Código de Descuento Exclusivo",
+      "useCode": "Use el código {code} al pagar",
+      "items": {
+        "mylio": {
+          "name": "Mylio",
+          "category": "Software de Gestión de Fotos",
+          "description": "Software profesional de organización de fotos que le ayuda a organizar, encontrar y proteger sus fotos en todos sus dispositivos. Perfecto para gestionar grandes colecciones de fotos con potentes funciones de búsqueda y etiquetado.",
+          "benefits": {
+            "1": "Organice fotos en múltiples dispositivos",
+            "2": "Búsqueda potente y reconocimiento facial",
+            "3": "Respaldo y sincronización automática",
+            "4": "Funciona sin conexión"
+          }
+        },
+        "myMemoriesSuite": {
+          "name": "My Memories Suite",
+          "category": "Software de Scrapbooking",
+          "description": "Software de scrapbooking digital que facilita la creación de hermosos libros de fotos, tarjetas y diseños. Transforme sus fotos digitales en impresionantes recuerdos con plantillas profesionales y herramientas de diseño.",
+          "benefits": {
+            "1": "Plantillas y diseños profesionales",
+            "2": "Interfaz fácil de arrastrar y soltar",
+            "3": "Cree libros de fotos, tarjetas y calendarios",
+            "4": "Imprima en casa o pida profesionalmente"
+          }
+        },
+        "archivalMethods": {
+          "name": "Archival Methods",
+          "category": "Almacenamiento y Preservación de Fotos",
+          "description": "Productos de almacenamiento de calidad de archivo premium diseñados para proteger y preservar sus fotos, documentos y recuerdos por generaciones. Todos los productos son libres de ácido, libres de lignina y seguros para fotos.",
+          "benefits": {
+            "1": "Materiales de archivo de calidad de museo",
+            "2": "Productos libres de ácido y lignina",
+            "3": "Amplia selección de álbumes y cajas de almacenamiento",
+            "4": "Fundas y envolturas con protección UV"
+          }
+        }
+      }
+    },
+    "tips": {
+      "title": "Consejos de Preservación de Fotos",
+      "subtitle": "Consejos profesionales para mantener sus recuerdos seguros por generaciones",
+      "items": {
+        "storage": {
+          "title": "Almacene Fotos en Lugares Frescos y Secos",
+          "description": "Mantenga sus fotos impresas alejadas del calor, la humedad y la luz solar directa. La temperatura de almacenamiento ideal es 65-70°F con 30-40% de humedad."
+        },
+        "archivalMaterials": {
+          "title": "Use Materiales de Calidad de Archivo",
+          "description": "Siempre use álbumes y cajas de almacenamiento libres de ácido y lignina. El papel y cartón regular pueden dañar las fotos con el tiempo."
+        },
+        "backups": {
+          "title": "Cree Múltiples Respaldos",
+          "description": "Siga la regla 3-2-1: Mantenga 3 copias de sus fotos digitales en 2 tipos diferentes de medios con 1 copia almacenada fuera del sitio."
+        },
+        "organize": {
+          "title": "Organice Mientras Avanza",
+          "description": "No espere hasta tener miles de fotos. Cree un sistema y manténgalo desde el principio."
+        }
+      }
+    },
+    "cta": {
+      "title": "¿Necesita Ayuda para Comenzar?",
+      "subtitle": "Permita que Pictures With Magic le guíe a través de su viaje de preservación de fotos. Ofrecemos consultas personalizadas y servicios adaptados a sus necesidades."
+    }
+  }
+}

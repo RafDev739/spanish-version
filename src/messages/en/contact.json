@@ -1,0 +1,93 @@
+{
+  "contact": {
+    "metadata": {
+      "title": "Book Your Free Consultation | Pictures With Magic",
+      "description": "Schedule a free, no-obligation consultation for photo scanning, organization, and restoration services. Serving Palm Beach, Broward, Pinellas, and Hillsborough counties."
+    },
+    "hero": {
+      "title": "Book Your Free Consultation",
+      "subtitle": "Let's discuss how we can help preserve your precious memories"
+    },
+    "form": {
+      "title": "Tell Us About Your Project",
+      "subtitle": "Fill out the form below and we'll get back to you within 24 hours.",
+      "fields": {
+        "name": "Name",
+        "namePlaceholder": "Your name",
+        "email": "Email",
+        "emailPlaceholder": "your@email.com",
+        "phone": "Phone",
+        "phonePlaceholder": "(555) 123-4567",
+        "service": "Service Interested In",
+        "servicePlaceholder": "Select a service",
+        "serviceOptions": {
+          "scanning": "Photo Scanning",
+          "organization": "Photo Organization",
+          "restoration": "Photo Restoration",
+          "albums": "Photo Albums",
+          "workshop": "Workshops",
+          "other": "Other"
+        },
+        "preferredContact": "Preferred Contact Method",
+        "preferredContactEmail": "Email",
+        "preferredContactPhone": "Phone",
+        "bestTime": "Best Time to Contact",
+        "bestTimePlaceholder": "Select a time",
+        "bestTimeOptions": {
+          "morning": "Morning (9 AM - 12 PM)",
+          "afternoon": "Afternoon (12 PM - 5 PM)",
+          "evening": "Evening (5 PM - 6 PM)",
+          "anytime": "Anytime"
+        },
+        "estimatedPhotos": "Estimated Number of Photos",
+        "estimatedPhotosPlaceholder": "Select a range",
+        "estimatedPhotosOptions": {
+          "less100": "Less than 100",
+          "100to500": "100 - 500",
+          "500to1000": "500 - 1,000",
+          "1000to5000": "1,000 - 5,000",
+          "5000plus": "More than 5,000",
+          "notSure": "Not sure"
+        },
+        "message": "Message",
+        "messagePlaceholder": "Tell us about your project..."
+      },
+      "submit": "Send Message",
+      "submitting": "Sending...",
+      "required": "Required fields. We'll respond within 24 hours.",
+      "success": {
+        "title": "Message sent successfully!",
+        "message": "Thank you for contacting us. We'll get back to you within 24 hours."
+      },
+      "error": {
+        "title": "Unable to send message",
+        "generic": "Something went wrong. Please try again.",
+        "network": "Network error. Please check your connection and try again."
+      },
+      "validation": {
+        "nameRequired": "Name is required",
+        "emailRequired": "Email is required",
+        "emailInvalid": "Please enter a valid email address",
+        "messageRequired": "Message is required",
+        "contactMethodRequired": "Please select a preferred contact method"
+      }
+    },
+    "whatToExpect": {
+      "title": "What to Expect",
+      "items": {
+        "freeConsultation": "Free 15-30 minute consultation",
+        "noObligation": "No obligation estimate",
+        "personalizedPlan": "Personalized preservation plan",
+        "flexibleScheduling": "Flexible scheduling options"
+      }
+    },
+    "quickContact": {
+      "title": "Prefer to Talk?",
+      "callUs": "Call Us",
+      "emailUs": "Email Us"
+    },
+    "faq": {
+      "title": "Common Questions"
+    }
+  }
+}

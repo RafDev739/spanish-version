@@ -1,8 +1,8 @@
 'use client';
 
-import Link from 'next/link';
-import { usePathname } from 'next/navigation';
+import { Link, usePathname } from '@/i18n/navigation';
 import { useState } from 'react';
+import { useTranslations } from 'next-intl';
 import { mainNavigation, type NavItem } from '@/config/navigation';
 import CTAButton from '@/components/ui/CTAButton';
 
@@ -13,20 +13,25 @@ interface MobileMenuProps {
 export default function MobileMenu({ onClose }: MobileMenuProps) {
   const pathname = usePathname();
   const [expandedItems, setExpandedItems] = useState<Set<string>>(new Set());
+  const t = useTranslations();
 
   const isActive = (href: string) => {
     if (href === '/') return pathname === '/';
     return pathname.startsWith(href);
   };
 
-  const toggleExpanded = (label: string) => {
+  const toggleExpanded = (labelKey: string) => {
     const newExpanded = new Set(expandedItems);
-    if (newExpanded.has(label)) {
-      newExpanded.delete(label);
+    if (newExpanded.has(labelKey)) {
+      newExpanded.delete(labelKey);
     } else {
-      newExpanded.add(label);
+      newExpanded.add(labelKey);
     }
     setExpandedItems(newExpanded);
+  };
+
+  const getLabel = (labelKey: string) => {
+    return t(labelKey);
   };
 
   return (
@@ -47,18 +52,18 @@ export default function MobileMenu({ onClose }: MobileMenuProps) {
                   }
                 `}
               >
-                {item.label}
+                {getLabel(item.labelKey)}
               </Link>
 
               {item.submenu && (
                 <button
-                  onClick={() => toggleExpanded(item.label)}
+                  onClick={() => toggleExpanded(item.labelKey)}
                   className="p-2 text-neutral-600 hover:text-primary"
-                  aria-label={`Toggle ${item.label} submenu`}
+                  aria-label={t('common.accessibility.toggleSubmenu', { item: getLabel(item.labelKey) })}
                 >
                   <svg
                     className={`w-5 h-5 transition-transform ${
-                      expandedItems.has(item.label) ? 'rotate-180' : ''
+                      expandedItems.has(item.labelKey) ? 'rotate-180' : ''
                     }`}
                     fill="none"
                     stroke="currentColor"
@@ -76,7 +81,7 @@ export default function MobileMenu({ onClose }: MobileMenuProps) {
             </div>
 
             {/* Submenu */}
-            {item.submenu && expandedItems.has(item.label) && (
+            {item.submenu && expandedItems.has(item.labelKey) && (
               <div className="ml-4 mt-1 space-y-1">
                 {item.submenu.map((subItem) => (
                   <Link
@@ -92,7 +97,7 @@ export default function MobileMenu({ onClose }: MobileMenuProps) {
                       }
                     `}
                   >
-                    {subItem.label}
+                    {getLabel(subItem.labelKey)}
                   </Link>
                 ))}
               </div>

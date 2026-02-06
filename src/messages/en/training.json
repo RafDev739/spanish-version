@@ -1,0 +1,26 @@
+{
+  "training": {
+    "metadata": {
+      "title": "Photo Organization Workshops | Save Your Photos Day | Sip & Sort",
+      "description": "Interactive photo organization workshops and training events. Learn memory preservation from a certified Photo Manager. Save Your Photos Day participant and Sip & Sort events available."
+    },
+    "hero": {
+      "title": "Training & Workshops",
+      "subtitle": "Learn how to organize and preserve your own photo collections"
+    },
+    "workshops": {
+      "savePhotosDay": {
+        "title": "Save Your Photos Day",
+        "description": "Join us for a special event dedicated to helping you preserve and protect your precious memories. Learn professional techniques and get hands-on assistance."
+      },
+      "sipAndSort": {
+        "title": "Sip & Sort Workshop",
+        "description": "A fun, social workshop where you bring your photos and we help you organize them. Enjoy refreshments while learning photo organization skills in a relaxed setting."
+      }
+    },
+    "cta": {
+      "title": "Want to Learn More?",
+      "subtitle": "Contact us to learn about upcoming workshops and training sessions"
+    }
+  }
+}

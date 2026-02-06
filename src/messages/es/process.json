@@ -1,0 +1,91 @@
+{
+  "process": {
+    "metadata": {
+      "title": "Nuestro Proceso | Cómo Funciona | Pictures With Magic",
+      "description": "Aprenda cómo preservamos sus preciosos recuerdos a través de nuestro simple proceso de 3 pasos. Desde la consulta gratuita hasta fotos organizadas y preservadas - manejamos todo con cuidado."
+    },
+    "hero": {
+      "title": "Cómo Funciona",
+      "subtitle": "Nuestro proceso simple y profesional asegura que sus preciosos recuerdos se preserven con cuidado"
+    },
+    "intro": {
+      "title": "Simple, Profesional y Personalizado",
+      "description": "Después de nuestra llamada telefónica inicial de cortesía, tengo una sesión de descubrimiento con usted para hacer un inventario del material y tener una mejor idea del tamaño de la colección y los tipos de medios en ella. Después de la sesión de descubrimiento, preparo un plan y se lo envío para su aprobación."
+    },
+    "printedPhotos": {
+      "title": "Fotos Impresas",
+      "steps": {
+        "organize": {
+          "title": "Organizar",
+          "description": "Trabajamos juntos para decidir cómo le gustaría organizar sus fotos. Trabajo en sesiones de 3-4 horas cada una para organizar sus fotos, desmontar álbumes, desenmarcar fotos y ordenar por fecha, evento o persona hasta que la fase de organización esté completa."
+        },
+        "digitize": {
+          "title": "Digitalizar",
+          "description": "Juntos seleccionamos qué fotos se escanearán. El escaneo profesional de alta resolución preserva cada detalle. Las fotos se organizan digitalmente en carpetas siguiendo el orden acordado, con convenciones de nombres consistentes. El precio del escaneo es separado de las sesiones."
+        },
+        "store": {
+          "title": "Almacenar",
+          "description": "Las fotos físicas se colocan cuidadosamente en cajas de archivo sin ácido para preservación a largo plazo. Las copias digitales se guardan en un disco duro externo. El tamaño de las cajas de archivo y el disco duro depende del tamaño de su colección. (Las cajas de archivo y el disco duro se cobran por separado.)"
+        }
+      }
+    },
+    "digitalPhotos": {
+      "title": "Fotos Digitales",
+      "steps": {
+        "plan": {
+          "title": "Planificar",
+          "description": "Preparo un plan detallado y el alcance del proyecto basado en las tareas involucradas. Juntos revisamos y decidimos el plan de acción adaptado a las necesidades de su colección de fotos digitales."
+        },
+        "organize": {
+          "title": "Organizar",
+          "description": "Trabajando en sesiones, realizo tareas como: selección (eliminar duplicados y fotos no deseadas), deduplicación, organización en estructuras de carpetas lógicas y agregar metadatos o etiquetas para búsqueda fácil."
+        },
+        "backup": {
+          "title": "Respaldar",
+          "description": "Su colección digital organizada se respalda de forma segura. Los archivos se entregan en un disco duro externo o almacenamiento en la nube de su elección. Proporciono orientación sobre cómo mantener una estrategia de respaldo confiable (regla 3-2-1: 3 copias, 2 tipos de medios diferentes, 1 fuera del sitio)."
+        }
+      }
+    },
+    "photoAlbums": {
+      "title": "Álbumes de Fotos",
+      "steps": {
+        "design": {
+          "title": "Diseñar",
+          "description": "Trabajamos juntos para decidir el tema, tamaño y estilo de su libro de fotos. Usted selecciona las fotos a incluir. Le ayudo a curar las mejores imágenes y sugerir diseños que cuenten su historia bellamente."
+        },
+        "review": {
+          "title": "Revisar",
+          "description": "Se realizan revisiones continuas con usted durante todo el proceso de diseño. Se incorporan los ajustes necesarios. Si las modificaciones resultan en un cambio al alcance del proyecto aprobado, puede haber un cargo adicional."
+        },
+        "deliver": {
+          "title": "Entregar",
+          "description": "Una vez aprobado, el álbum se envía a la empresa de impresión seleccionada con usted. El precio de impresión depende de la imprenta elegida y no depende de Pictures With Magic. Su álbum terminado se entrega listo para disfrutar y compartir."
+        }
+      }
+    },
+    "additionalHelp": {
+      "title": "Formas Adicionales en que Podemos Ayudar",
+      "workshops": {
+        "title": "Talleres y Capacitación",
+        "description": "Aprenda a organizar sus propias fotos con nuestros talleres prácticos. Perfecto para entusiastas del DIY que quieren orientación experta.",
+        "items": {
+          "savePhotosDay": "Save Your Photos Day",
+          "sipAndSort": "Taller Sip & Sort"
+        }
+      },
+      "resources": {
+        "title": "Recursos Útiles",
+        "description": "Acceda a nuestra biblioteca de guías, consejos y mejores prácticas para la preservación y organización de fotos.",
+        "items": {
+          "preservationTips": "Consejos de Preservación de Fotos",
+          "organizationBestPractices": "Mejores Prácticas de Organización",
+          "digitalStorageGuide": "Guía de Almacenamiento Digital"
+        }
+      }
+    },
+    "cta": {
+      "title": "¿Listo para Comenzar?",
+      "subtitle": "Preservemos juntos sus preciosos recuerdos"
+    }
+  }
+}

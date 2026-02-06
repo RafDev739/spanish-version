@@ -1,0 +1,60 @@
+{
+  "common": {
+    "siteName": "Pictures With Magic",
+    "tagline": "Preserving memories for generations",
+    "cta": {
+      "primary": "Book a Free Consultation",
+      "secondary": "Get Started",
+      "seeOurWork": "See Our Work",
+      "learnMore": "Learn More",
+      "viewGallery": "View Gallery",
+      "viewAllServices": "View All Services",
+      "getInTouch": "Get In Touch",
+      "contactUs": "Contact Us",
+      "viewOurServices": "View Our Services",
+      "exploreResources": "Explore Resources",
+      "visitWebsite": "Visit Website"
+    },
+    "accessibility": {
+      "skipToContent": "Skip to content",
+      "openMenu": "Open menu",
+      "closeMenu": "Close menu",
+      "toggleSubmenu": "Toggle {item} submenu"
+    },
+    "footer": {
+      "services": "Services",
+      "quickLinks": "Quick Links",
+      "connect": "Connect",
+      "businessHours": "Business Hours",
+      "monFri": "Mon-Fri: 9am-6pm",
+      "sat": "Sat: 10am-4pm",
+      "sun": "Sun: Closed",
+      "copyright": "© {year} {name}. All rights reserved.",
+      "privacyPolicy": "Privacy Policy",
+      "termsOfService": "Terms of Service",
+      "localPickupDelivery": "Local pickup & delivery available"
+    },
+    "whyChooseUs": {
+      "title": "Why Choose Pictures With Magic?",
+      "subtitle": "Professional service with a personal touch",
+      "professionalQuality": "Professional Quality",
+      "professionalQualityDesc": "High-resolution scanning and expert restoration techniques",
+      "safeSecure": "Safe & Secure",
+      "safeSecureDesc": "Your precious memories are handled with care and security",
+      "fastTurnaround": "Fast Turnaround",
+      "fastTurnaroundDesc": "Efficient service without compromising on quality",
+      "personalService": "Personal Service",
+      "personalServiceDesc": "One-on-one consultation and customized solutions"
+    },
+    "readyToPreserve": {
+      "title": "Ready to Preserve Your Memories?",
+      "subtitle": "Get started today with a free consultation"
+    },
+    "languageSwitcher": {
+      "english": "EN",
+      "spanish": "ES",
+      "switchToEnglish": "Switch to English",
+      "switchToSpanish": "Cambiar a Español"
+    }
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "resources": {
+    "metadata": {
+      "title": "Resources",
+      "description": "Recommended tools, software, and products for photo organization, preservation, and archival storage from Pictures With Magic."
+    },
+    "hero": {
+      "title": "Recommended Resources",
+      "subtitle": "Professional tools and products we trust for photo preservation"
+    },
+    "products": {
+      "title": "Recommended Products & Services",
+      "subtitle": "These are the tools and products we personally use and recommend to our clients for photo organization, preservation, and creative projects.",
+      "affiliateDisclosure": "Some of the links on this page are affiliate links. This means we may earn a small commission if you make a purchase through these links, at no additional cost to you. We only recommend products and services we personally use and believe will benefit our clients.",
+      "keyBenefits": "Key Benefits:",
+      "exclusiveDiscount": "Exclusive Discount Code",
+      "useCode": "Use code {code} at checkout",
+      "items": {
+        "mylio": {
+          "name": "Mylio",
+          "category": "Photo Management Software",
+          "description": "Professional photo organization software that helps you organize, find, and protect your photos across all your devices. Perfect for managing large photo collections with powerful search and tagging features.",
+          "benefits": {
+            "1": "Organize photos across multiple devices",
+            "2": "Powerful search and face recognition",
+            "3": "Automatic backup and sync",
+            "4": "Works offline"
+          }
+        },
+        "myMemoriesSuite": {
+          "name": "My Memories Suite",
+          "category": "Scrapbooking Software",
+          "description": "Digital scrapbooking software that makes it easy to create beautiful photo books, cards, and layouts. Transform your digital photos into stunning keepsakes with professional templates and design tools.",
+          "benefits": {
+            "1": "Professional templates and designs",
+            "2": "Easy drag-and-drop interface",
+            "3": "Create photo books, cards, and calendars",
+            "4": "Print at home or order professionally"
+          }
+        },
+        "archivalMethods": {
+          "name": "Archival Methods",
+          "category": "Photo Storage & Preservation",
+          "description": "Premium archival-quality storage products designed to protect and preserve your photos, documents, and memorabilia for generations. All products are acid-free, lignin-free, and photo-safe.",
+          "benefits": {
+            "1": "Museum-quality archival materials",
+            "2": "Acid-free and lignin-free products",
+            "3": "Wide selection of albums and storage boxes",
+            "4": "UV-protective sleeves and enclosures"
+          }
+        }
+      }
+    },
+    "tips": {
+      "title": "Photo Preservation Tips",
+      "subtitle": "Professional advice for keeping your memories safe for generations to come",
+      "items": {
+        "storage": {
+          "title": "Store Photos in Cool, Dry Places",
+          "description": "Keep your printed photos away from heat, humidity, and direct sunlight. Ideal storage temperature is 65-70°F with 30-40% humidity."
+        },
+        "archivalMaterials": {
+          "title": "Use Archival-Quality Materials",
+          "description": "Always use acid-free, lignin-free albums and storage boxes. Regular paper and cardboard can damage photos over time."
+        },
+        "backups": {
+          "title": "Create Multiple Backups",
+          "description": "Follow the 3-2-1 rule: Keep 3 copies of your digital photos on 2 different types of media with 1 copy stored offsite."
+        },
+        "organize": {
+          "title": "Organize as You Go",
+          "description": "Don't wait until you have thousands of photos. Create a system and stick to it from the start."
+        }
+      }
+    },
+    "cta": {
+      "title": "Need Help Getting Started?",
+      "subtitle": "Let Pictures With Magic guide you through your photo preservation journey. We offer personalized consultations and services tailored to your needs."
+    }
+  }
+}
